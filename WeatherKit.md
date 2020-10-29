@@ -26,8 +26,7 @@ User wants to check the weather forecast of current and other cities. On visitin
 
 ## Use Case Scenario 
 
-[UseCasediagram](Design Layout )
-
+![usecase](https://bellevuec.sharepoint.com/teams/Weatherkit/Shared%20Documents/General/Diagrams/UseCase-diagram.jpg)
 ## List of Steps 
 1. Check internet is connected 
 2. Launch the application
