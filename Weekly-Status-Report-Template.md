@@ -1,4 +1,4 @@
-Header (Team name, members names, date, github repo/wiki) 
+
 # Weather Kit
 ### Team Members:	Carl Nelson, Trupti Dalia, Britney, Dylan York
 ### 10/28/20
@@ -7,7 +7,7 @@ Header (Team name, members names, date, github repo/wiki)
 
 <hr>
 
-Staffing 
+**Staffing**
 
 Assigning Accountability is key to meeting goals and deadlines.  Never leave a meeting at which a task or deliverable has been discussed without ensuring someone has been assigned accountability.  Flexibility suggests that each sprint may require team members change roles for a sprint, and even rotate members in and out of the team.  It is best to keep these roles during the sprint unless something significant arises. 
 
@@ -207,12 +207,22 @@ EVERYONE IS EXPECTED TO CONTRIBUTE SOMETHING TO ALL PARTS OF THE PROJECT.
    </tbody>
        <tr>
          <td></td>
-         <td></td>
+         <td>Fill Out Team Charter</td>
          <td></td> 
        </tr>
        <tr>
          <td></td>
+         <td>Set Up Github Repository and Project</td>
+         <td></td> 
+       </tr>
+       <tr>
          <td></td>
+         <td>Weekly Status Report </td>
+         <td></td> 
+       </tr>
+       <tr>
+         <td></td>
+         <td>Add Pages to GitHub Wiki</td>
          <td></td> 
        </tr>
        <tr>
