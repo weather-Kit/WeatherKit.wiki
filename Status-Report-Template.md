@@ -9,3 +9,6 @@
 </table>
 
 <h2>Task List – Work Breakdown Structure (WBS)</h2>
+<h3>Tasks remaining</h3>
+<h3>Tasks remaining</h3>
+<h3>Tasks remaining</h3>
