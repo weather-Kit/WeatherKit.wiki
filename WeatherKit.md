@@ -19,18 +19,19 @@ In the next version, WeatherKit will store data centrally making it easy for use
 Assumptions: 
 
 1. User has a device (computer/laptop/mobile/tablet/etc)  
-
 2. User device has access to a web browser 
-
 3. User device’s browser has access to internet  
 
 User wants to check the weather forecast of current and other cities. On visiting the WeatherKit website, weather details of the current location are displayed. User can type any location name or zip code and select a preferred location from the drop-down of matching list. Weather details of that selected location will be displayed. User can request for any valid location and the weather details will be shown up. User can Add Locations to access weather easily at any given time without searching for location. User can set Settings/Preferences for preferred location, different units, time, and more formats. 
 
-Use Case Scenario 
+## Use Case Scenario 
 
 insert image
 
-List of Steps 
+## List of Steps 
+1. Check internet is connected 
+2. Launch the application
+   2.1 Interface 
 
 [Team Charter](Team-Charter)
 
