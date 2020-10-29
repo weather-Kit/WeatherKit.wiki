@@ -26,7 +26,7 @@ User wants to check the weather forecast of current and other cities. On visitin
 
 ## Use Case Scenario 
 
-![UseCase-diagram](Design Layout )
+[UseCasediagram](Design Layout )
 
 ## List of Steps 
 1. Check internet is connected 
