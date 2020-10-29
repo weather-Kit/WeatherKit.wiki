@@ -228,8 +228,7 @@ EVERYONE IS EXPECTED TO CONTRIBUTE SOMETHING TO ALL PARTS OF THE PROJECT.
    </tbody>
 </table>
 
-**5.  Problems encountered or potential problems expected:** 
-1.  Tasks remaining to do 
+**5.  Problems encountered or potential problems expected:**  
 <table>
    <thead>
      <th>Problem</th>
