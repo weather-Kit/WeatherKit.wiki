@@ -30,7 +30,7 @@ insert image
 
 ## List of Steps 
 1. Check internet is connected 
-2. Launch the application</br>
+2. Launch the application
    2.1 Interface 
 
 [Team Charter](Team-Charter)
