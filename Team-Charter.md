@@ -6,7 +6,7 @@
 <tr><td><h3>Lead Contact:</h3></td><td>Carl Nelson</td></tr>
 </table>
 
-Project Statement, Scope and Scale 
+<h3>Project Statement, Scope and Scale</h3>
 
 WeatherKit provides an easy way to access weather from anywhere using any device with the access of internet and a browser. WeatherKit is free to use and does not require any login. It stores the user preferences on the device, making it easy for future usage. 
 
