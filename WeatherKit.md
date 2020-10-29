@@ -2,7 +2,7 @@
 
 WeatherKit is easy to use, lightweight, flexible application to view weather forecasts. Its continuous integration helps know the weather of any location(s) at any time in different units and formats.
 
-Scope 
+## Scope 
 
 WeatherKit provides an easy way to access weather from anywhere using any device with the access of internet and a browser. WeatherKit is free to use and does not require any login. It stores the user preferences on the device, making it easy for future usage. 
 
@@ -10,7 +10,7 @@ WeatherKit uses OpenWeatherMap and Weatherbit APIs, a combination of the best AP
 
 In the next version, WeatherKit will store data centrally making it easy for users to login from any device synchronizing the preferences.
 
-Project Details 
+## Project Details 
 
  
 
