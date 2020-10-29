@@ -26,12 +26,30 @@ User wants to check the weather forecast of current and other cities. On visitin
 
 ## Use Case Scenario 
 
-![usecase](https://bellevuec.sharepoint.com/teams/Weatherkit/Shared%20Documents/General/Diagrams/UseCase-diagram.jpg)
+add img
+
 ## List of Steps 
 1. Check internet is connected 
 2. Launch the application
 ADD STEPS
 
+## Tests 
+
+Add tests
+
+## Activity Diagram of the app: 
+
+add img
+
+On fulfilling successful requirements for the launch, 
+
+add img
+
+## Class Diagrams 
+
+## Sequence Diagram of the app: 
+
+add img
 
 [Team Charter](Team-Charter)
 
