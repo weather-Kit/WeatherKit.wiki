@@ -69,56 +69,110 @@ ADD STEPS
       </tr>
       <tr>
          <td>2.2</td>
+         <td>Launch Screen</td>
+         <td>2.2</td>
+         <td></td>
       </tr>
       <tr>
          <td>2.2.1</td>
+         <td>Establish secure connection to the remote server</td>
+         <td>2.2.1</td>
+         <td>Successfully connected to the remote server</td>
       </tr>
       <tr>
          <td>2.2.2</td>
+         <td>Retrieve location</td>
+         <td>2.2.2</td>
+         <td>Ensure a location is available to make the API call</td>
       </tr>
       <tr>
          <td>2.2.3</td>
+         <td>API call is made to access weather details for the location</td>
+         <td>2.2.3</td>
+         <td>Post details are successfully retrieved and parsed</td>
       </tr>
       <tr>
          <td>2.3</td>
+         <td>Design layout with weather details passed by API</td>
+         <td>2.3</td>
+         <td>Ensure details are placed in respective elements</td>
       </tr>
       <tr>
          <td>3</td>
+         <td>Select Location</td>
+         <td>3</td>
+         <td>Ensure weather details of a selected valid location is displayed</td>
       </tr>
       <tr>
          <td>3.1</td>
+         <td>Enter zip code or city name as location</td>
+         <td>3.1</td>
+         <td>Search all matching locations on user entry via the API call</td>
       </tr>
       <tr>
          <td>3.2</td>
+<td>Design Layout</td>
+         <td>2.1.1</td>
+         <td>Ensure all elements are placed and visible appropriately as per screen</td>
       </tr>
       <tr>
          <td>3.3</td>
+<td>Design Layout</td>
+         <td>2.1.1</td>
+         <td>Ensure all elements are placed and visible appropriately as per screen</td>
       </tr>
       <tr>
          <td>3.4</td>
+<td>Design Layout</td>
+         <td>2.1.1</td>
+         <td>Ensure all elements are placed and visible appropriately as per screen</td>
       </tr>
       <tr>
          <td>3.5</td>
+<td>Design Layout</td>
+         <td>2.1.1</td>
+         <td>Ensure all elements are placed and visible appropriately as per screen</td>
       </tr>
          <td>4</td>
+<td>Design Layout</td>
+         <td>2.1.1</td>
+         <td>Ensure all elements are placed and visible appropriately as per screen</td>
       </tr>
       <tr>
          <td>5</td>
+<td>Design Layout</td>
+         <td>2.1.1</td>
+         <td>Ensure all elements are placed and visible appropriately as per screen</td>
       </tr>
       <tr>
          <td>5.1</td>
+<td>Design Layout</td>
+         <td>2.1.1</td>
+         <td>Ensure all elements are placed and visible appropriately as per screen</td>
       </tr>
       <tr>
          <td>5.2</td>
+<td>Design Layout</td>
+         <td>2.1.1</td>
+         <td>Ensure all elements are placed and visible appropriately as per screen</td>
       </tr>
       <tr>
          <td>5.3</td>
+<td>Design Layout</td>
+         <td>2.1.1</td>
+         <td>Ensure all elements are placed and visible appropriately as per screen</td>
       </tr>
       <tr>
          <td>5.4</td>
+<td>Design Layout</td>
+         <td>2.1.1</td>
+         <td>Ensure all elements are placed and visible appropriately as per screen</td>
       </tr>
       <tr>
          <td>5.5</td>
+<td>Design Layout</td>
+         <td>2.1.1</td>
+         <td>Ensure all elements are placed and visible appropriately as per screen</td>
       </tr>
    </tbody>
 </table>
