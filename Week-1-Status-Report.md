@@ -51,3 +51,234 @@ EVERYONE IS EXPECTED TO CONTRIBUTE SOMETHING TO ALL PARTS OF THE PROJECT.
    </tbody>
 </table>
 
+**Task List – Work Breakdown Structure (WBS)**
+
+1.  Tasks remaining to do 
+<table>
+   <thead>
+     <th>ID</th>
+     <th>Task Name</th>
+     <th>Dependencies</th>
+     <th>Resources</th>
+     <th>Duration</th>
+     <th>Start Date</th>
+     <th>Stop Date</th>
+     <th>Staff</th>
+   </thead>
+   </tbody>
+       <tr>
+         <td></td>
+         <td></td>
+         <td></td> 
+         <td></td>
+         <td></td>
+         <td></td> 
+         <td></td>
+         <td></td>
+       </tr>
+       <tr>
+         <td></td>
+         <td></td>
+         <td></td> 
+         <td></td>
+         <td></td>
+         <td></td> 
+         <td></td>
+         <td></td>
+       </tr>
+       <tr>
+         <td></td>
+         <td></td>
+         <td></td> 
+         <td></td>
+         <td></td>
+         <td></td> 
+         <td></td>
+         <td></td> 
+       </tr>
+       <tr>
+         <td></td>
+         <td></td>
+         <td></td> 
+         <td></td>
+         <td></td>
+         <td></td> 
+         <td></td>
+         <td></td> 
+       </tr>
+   </tbody>
+</table>
+
+
+2. Current Tasks
+<table>
+   <thead>
+     <th>ID</th>
+     <th>Task Name</th>
+     <th>Percent Complete </th>
+     <th>Staff</th>
+     <th>Issues</th>
+     <th>Acceptance Review</th>
+   </thead>
+   </tbody>
+       <tr>
+         <td></td> 
+         <td></td>
+         <td></td>
+         <td></td> 
+         <td></td>
+         <td></td>
+       </tr>
+       <tr>
+         <td></td> 
+         <td></td>
+         <td></td>
+         <td></td> 
+         <td></td>
+         <td></td>
+       </tr>
+       <tr>
+         <td></td> 
+         <td></td>
+         <td></td>
+         <td></td> 
+         <td></td>
+         <td></td> 
+       </tr>
+       <tr>
+         <td></td> 
+         <td></td>
+         <td></td>
+         <td></td> 
+         <td></td>
+         <td></td> 
+       </tr>
+   </tbody>
+</table>
+
+3. Completed Tasks 
+<table>
+   <thead>
+     <th>ID</th>
+     <th>Task Name</th>
+     <th>Date Complete </th>
+     <th>Staff</th>
+     <th>Acceptance Review/Staff:Date</th>
+   </thead>
+   </tbody>
+       <tr>
+         <td></td>
+         <td></td>
+         <td></td> 
+         <td></td>
+         <td></td>
+       </tr>
+       <tr>
+         <td></td>
+         <td></td>
+         <td></td> 
+         <td></td>
+         <td></td>
+       </tr>
+       <tr>
+         <td></td>
+         <td></td>
+         <td></td> 
+         <td></td>
+         <td></td> 
+       </tr>
+       <tr>
+         <td></td>
+         <td></td>
+         <td></td> 
+         <td></td>
+         <td></td> 
+       </tr>
+   </tbody>
+</table>
+
+4. Activity Summary
+<table>
+   <thead>
+     <th>Hours</th>
+     <th>Task Name</th>
+     <th>Notes</th>
+   </thead>
+   </tbody>
+       <tr>
+         <td></td>
+         <td></td>
+         <td></td> 
+       </tr>
+       <tr>
+         <td></td>
+         <td></td>
+         <td></td> 
+       </tr>
+       <tr>
+         <td></td>
+         <td></td>
+         <td></td> 
+       </tr>
+       <tr>
+         <td></td>
+         <td></td>
+         <td></td> 
+       </tr>
+   </tbody>
+</table>
+
+**5.  Problems encountered or potential problems expected:** 
+1.  Tasks remaining to do 
+<table>
+   <thead>
+     <th>Problem</th>
+     <th>Accountability</th>
+     <th>Cause</th>
+     <th>Troubleshooting</th>
+     <th>Solution</th>
+     <th>Unresolved</th>
+     <th>Plan</th>
+   </thead>
+   </tbody>
+       <tr>
+         <td></td>
+         <td></td> 
+         <td></td>
+         <td></td>
+         <td></td> 
+         <td></td>
+         <td></td>
+       </tr>
+       <tr>
+         <td></td>
+         <td></td> 
+         <td></td>
+         <td></td>
+         <td></td> 
+         <td></td>
+         <td></td>
+       </tr>
+       <tr>
+         <td></td>
+         <td></td> 
+         <td></td>
+         <td></td>
+         <td></td> 
+         <td></td>
+         <td></td> 
+       </tr>
+       <tr>
+         <td></td>
+         <td></td> 
+         <td></td>
+         <td></td>
+         <td></td> 
+         <td></td>
+         <td></td> 
+       </tr>
+   </tbody>
+</table>
+
+6. Team Retrospective
+
