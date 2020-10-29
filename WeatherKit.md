@@ -45,103 +45,81 @@ ADD STEPS
    </tbody>
        <tr>
          <td>1</td>
-       </tr>
-       <tr>
-         <td>2</td>
-      </tr>
-      <tr>
-         <td>2.1</td>
-      </tr>
-      <tr>
-         <td>2.1.1</td>
-      </tr>
-      <tr>
-         <td>2.2</td>
-      </tr>
-      <tr>
-         <td>2.2.1</td>
-      </tr>
-      <tr>
-         <td>2.2.2</td>
-      </tr>
-      <tr>
-         <td>2.2.3</td>
-      </tr>
-      <tr>
-         <td>2.3</td>
-      </tr>
-      <tr>
-         <td>3</td>
-      </tr>
-      <tr>
-         <td>3.1</td>
-      </tr>
-      <tr>
-         <td>3.2</td>
-      </tr>
-      <tr>
-         <td>3.3</td>
-      </tr>
-      <tr>
-         <td>3.4</td>
-      </tr>
-      <tr>
-         <td>3.5</td>
-      </tr>
-         <td>4</td>
-      </tr>
-      <tr>
-         <td>5</td>
-      </tr>
-      <tr>
-         <td>5.1</td>
-      </tr>
-      <tr>
-         <td>5.2</td>
-      </tr>
-      <tr>
-         <td>5.3</td>
-      </tr>
-      <tr>
-         <td>5.4</td>
-      </tr>
-      <tr>
-         <td>5.5</td>
-      </tr>
-       <tr>
          <td>Check internet is connected</td>
-         <td>Launch the application</td>
-         <td>Interface</td> 
-       </tr>
-       <tr>
          <td>1</td>
-         <td>2</td>
-         <td>2.1</td>
-         <td>2.1.1</td>
-         <td>2.2</td>
-         <td>2.2.1</td>
-         <td>2.2.2</td>
-         <td>2.2.3</td>
-         <td>2.3</td>
-         <td>3</td>
-         <td>3.1</td>
-         <td>3.2</td>
-         <td>3.3</td>
-         <td>3.4</td>
-         <td>3.5</td>
-         <td>4</td>
-         <td>5</td>
-         <td>5.1</td>
-         <td>5.2</td>
-         <td>5.3</td>
-         <td>5.4</td>
-         <td>5.5</td>
+         <td>Successfully internet connected</td>
        </tr>
        <tr>
-         <td>Successfully internet connected</td>
-         <td>Ensure the application is launched successfully.</td>
-         <td>Retrieve locally stored settings data.</td> 
-       </tr>
+         <td>2</td>
+         <td>Launch the application</td>
+         <td>2</td>
+         <td>Ensure the application is launched successfully</td>
+      </tr>
+      <tr>
+         <td>2.1</td>
+         <td>Interface</td>
+         <td>2.1</td>
+         <td>Retrieve locally stored settings data</td>
+      </tr>
+      <tr>
+         <td>2.1.1</td>
+         <td>Design Layout</td>
+         <td>2.1.1</td>
+         <td>Ensure all elements are placed and visible appropriately as per screen</td>
+      </tr>
+      <tr>
+         <td>2.2</td>
+      </tr>
+      <tr>
+         <td>2.2.1</td>
+      </tr>
+      <tr>
+         <td>2.2.2</td>
+      </tr>
+      <tr>
+         <td>2.2.3</td>
+      </tr>
+      <tr>
+         <td>2.3</td>
+      </tr>
+      <tr>
+         <td>3</td>
+      </tr>
+      <tr>
+         <td>3.1</td>
+      </tr>
+      <tr>
+         <td>3.2</td>
+      </tr>
+      <tr>
+         <td>3.3</td>
+      </tr>
+      <tr>
+         <td>3.4</td>
+      </tr>
+      <tr>
+         <td>3.5</td>
+      </tr>
+         <td>4</td>
+      </tr>
+      <tr>
+         <td>5</td>
+      </tr>
+      <tr>
+         <td>5.1</td>
+      </tr>
+      <tr>
+         <td>5.2</td>
+      </tr>
+      <tr>
+         <td>5.3</td>
+      </tr>
+      <tr>
+         <td>5.4</td>
+      </tr>
+      <tr>
+         <td>5.5</td>
+      </tr>
    </tbody>
 </table>
 
