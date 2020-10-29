@@ -21,7 +21,7 @@ WeatherKit uses OpenWeatherMap and Weatherbit APIs, a combination of the best AP
 <hr>
 
 <strong>Task Assignments:</strong> 
-
+Tasks will be assigned collaboratively, but project lead will have the final word on assignments in the case of uncertainty or disagreements.
  
 
 Communication Platforms: Microsoft Teams 
