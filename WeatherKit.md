@@ -26,12 +26,13 @@ User wants to check the weather forecast of current and other cities. On visitin
 
 ## Use Case Scenario 
 
-insert image
+![UseCase-diagram](Design Layout )
 
 ## List of Steps 
 1. Check internet is connected 
 2. Launch the application
-   2.1 Interface 
+ADD STEPS
+
 
 [Team Charter](Team-Charter)
 
