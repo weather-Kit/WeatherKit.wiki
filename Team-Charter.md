@@ -12,17 +12,16 @@ WeatherKit provides an easy way to access weather from anywhere using any device
 
 WeatherKit uses OpenWeatherMap and Weatherbit APIs, a combination of the best API’s to enhance user experience and functionality of WeatherKit. WeatherKit found many customers are used to a temperature unit and prefer to know temperature in same unit, despite another unit may be used locally. To facilitate this, WeatherKit provides a unique optional feature to show temperature in Celsius and Fahrenheit. 
 
-Team Management Plan 
+<h3>Team Management Plan</h3>
+<strong>Roles:</strong>
+<hr>
+<strong>Project Lead:</strong> Trupti Dalia<br>
+<strong>Communications:</strong> Dylan York<br>
+<strong>Scribe:</strong> Britney O’Dell<br>
+<strong>Merge Management:</strong> Carl Nelson<br>
+<hr>
 
-Project Lead: Trupti Dalia  
-
-Communications: Dylan York  
-
-Scribe: Britney O’Dell 
-
-Merge Management: Carl Nelson  
-
-Task Assignments:  
+<strong>Task Assignments:</strong> 
 
  
 
