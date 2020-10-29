@@ -20,25 +20,27 @@ WeatherKit uses OpenWeatherMap and Weatherbit APIs, a combination of the best AP
 <strong>Merge Management:</strong> Carl Nelson<br>
 <hr>
 
-<strong>Task Assignments:</strong> 
-Tasks will be assigned collaboratively, but project lead will have the final word on assignments in the case of uncertainty or disagreements.
- 
+<ol style="list-style-type:lower-alpha;">
+<li><strong>Task Assignments:</strong> Tasks will be assigned collaboratively, but project lead will have the final word on assignments in the case of uncertainty or disagreements.</li>
+<li><strong>Communication Platforms:</strong> Microsoft Teams</li>
+<li><strong>Documentation:</strong> Github Wiki</li>
+<li><strong>Weekly Merge Management:</strong> Carl Nelson Will Keep track</li>
+<li><strong>Change Management:</strong> Github Project</li>
+</ol>
+<h3>Team Members / Skills Inventory</h3>
+<hr>
 
-Communication Platforms: Microsoft Teams 
+* Trupti Dalia:  
 
-Documentation:  Github Wiki 
+* Britney O’Dell: C#, HTML, JavaScript, ASP.NET, SQL, CSS 
 
-Weekly Merge Management: Carl Nelson Will Keep track  
+* Carl Nelson: C#, ASP.NET, SQL, HTML, JavaScript 
 
-Change Management: Github Project 
+* Dylan York: C#, JavaScript, HTML, ASP.NET, SQL, CSS
 
-Team Members / Skills Inventory 
-
-Trupti Dalia  
-
-Team Meetings - Expectations and Responsibilities 
-
-Meetings will occur on Thursday at 3:30pm till 5:00 
+<h3>Team Meetings - Expectations and Responsibilities </h3>
+<hr>
+Meetings will occur on Thursday at 3:30pm till 5:00
 
 Meetings will also occur on Monday and Wednesday at the given time in class 
 
@@ -52,11 +54,11 @@ Equal Commitment
 
 Trupti: I will give my best to the team ensuring I fulfil all duties and responsibilities assigned to me and helping team and team members achieve the goal. 
 
-Carl: I will give as much time as needed to fulfill all of my duties and responsibilities, and remain available  
+Carl: I will give as much time as needed to fulfill all of my duties and responsibilities and remain available to help the team at all hours as long as I am not in-class, at work, or sleeping. 
 
-Britney: 
+Britney: I will ensure I complete all required tasks on-time and help with anything extra as needed. If I get stuck on anything, I’ll make sure to communicate with the team as appropriate. 
 
-Dylan: I will give my best  
+Dylan: I will give my best to get my tasks done and want to be able to help my teammates if they are in trouble. Communication is key for me and I will be wanting to make sure to be at all meetings
 
 Conflict Management Plan 
 
