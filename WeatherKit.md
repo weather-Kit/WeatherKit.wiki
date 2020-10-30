@@ -28,11 +28,40 @@ User wants to check the weather forecast of current and other cities. On visitin
 
 add img
 
-## List of Steps 
-1. Check internet is connected 
-2. Launch the application
-ADD STEPS
+## List of Steps
 
+<ol>
+    <li>Check internet is connected</li>
+    <li>Launch the application 
+        <ol>
+            <li>Interface
+                <ol>
+                    <li>Design Layout</li>
+                </ol>
+            </li>
+            <li>Launch Screen
+                <ol>
+                    <li>Establish secure connection to the remote server</li>
+                    <li>Retrieve location
+                        <ol>
+                            <li>Retrieve if any preferred location is set by the user</li>
+                            <li>If not, if location access is permitted retrieve the current location</li>
+                            <li>If location access is not permitted, user provides permission to the app to access location and/or sets the location</li>
+                        </ol>
+                    </li>
+                    <li>API call is made to access weather details for the location</li>
+                </ol>
+            </li>
+            <li>Design layout with weather details passed by API</li>
+        </ol>
+    </li>
+    <li>Select Location</li>
+    <li>Add Location</li>
+    <li>Settings</li>
+    <li>Close app</li>
+</ol>
+
+Will finish the rest before Sunday
 ## Test Plan
 
 <table>
