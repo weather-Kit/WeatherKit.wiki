@@ -33,7 +33,7 @@ add img
 2. Launch the application
 ADD STEPS
 
-## Tests 
+## Test Plan
 
 <table>
    <thead>
