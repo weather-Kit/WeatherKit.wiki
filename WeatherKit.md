@@ -111,68 +111,68 @@ ADD STEPS
       </tr>
       <tr>
          <td>3.2</td>
-<td>Design Layout</td>
-         <td>2.1.1</td>
-         <td>Ensure all elements are placed and visible appropriately as per screen</td>
+         <td>Matching options listed as a drop-down</td>
+         <td>3.2</td>
+         <td>Ensure the search locations are shown in the drop-down element</td>
       </tr>
       <tr>
          <td>3.3</td>
-<td>Design Layout</td>
-         <td>2.1.1</td>
-         <td>Ensure all elements are placed and visible appropriately as per screen</td>
+         <td>Select location from the available drop-down options</td>
+         <td>3.3</td>
+         <td>Retrieve the location selection from the drop-down</td>
       </tr>
       <tr>
          <td>3.4</td>
-<td>Design Layout</td>
-         <td>2.1.1</td>
-         <td>Ensure all elements are placed and visible appropriately as per screen</td>
+         <td>API call is made to access weather details for the location</td>
+         <td>3.4</td>
+         <td>Post details are successfully retrieved and parsed</td>
       </tr>
       <tr>
          <td>3.5</td>
-<td>Design Layout</td>
-         <td>2.1.1</td>
-         <td>Ensure all elements are placed and visible appropriately as per screen</td>
+         <td>Weather details are displayed</td>
+         <td>3.5</td>
+         <td>Ensure details are placed in respective elements</td>
       </tr>
          <td>4</td>
-<td>Design Layout</td>
-         <td>2.1.1</td>
-         <td>Ensure all elements are placed and visible appropriately as per screen</td>
+         <td>Add Location</td>
+         <td>4</td>
+         <td>Ensure a location can be added for weather retrieval with ease</td>
       </tr>
       <tr>
          <td>5</td>
-<td>Design Layout</td>
-         <td>2.1.1</td>
-         <td>Ensure all elements are placed and visible appropriately as per screen</td>
+         <td>Settings </td>
+         <td>5</td>
+         <td>Set default values for ease of operations and store locally</td>
       </tr>
       <tr>
          <td>5.1</td>
-<td>Design Layout</td>
-         <td>2.1.1</td>
-         <td>Ensure all elements are placed and visible appropriately as per screen</td>
+         <td>Preferred location</td>
+         <td>5.1</td>
+         <td>Ensure using Select Location, a preferred location can be set</td>
       </tr>
       <tr>
          <td>5.2</td>
-<td>Design Layout</td>
-         <td>2.1.1</td>
-         <td>Ensure all elements are placed and visible appropriately as per screen</td>
+         <td>View Temperature in C, F, or both</td>
+         <td>5.2</td>
+         <td>Ensure the temperature is displayed in appropriate unit(s)</td>
       </tr>
       <tr>
          <td>5.3</td>
-<td>Design Layout</td>
-         <td>2.1.1</td>
-         <td>Ensure all elements are placed and visible appropriately as per screen</td>
+         <td>Units in Imperial (F, mph, in), Metric (C, km/h, mm), or Hybrid (C, mph, mm)</td>
+         <td>5.3</td>
+         <td>Ensure the weather details are displayed in selected units</td>
       </tr>
       <tr>
          <td>5.4</td>
-<td>Design Layout</td>
-         <td>2.1.1</td>
-         <td>Ensure all elements are placed and visible appropriately as per screen</td>
+         <td>Wind Direction Cardinal (N, S, E, W), or Degrees (0 – 360)</td>
+         <td>5.4</td>
+         <td>Ensure wind direction details are displayed in proper pattern</td>
       </tr>
       <tr>
          <td>5.5</td>
-<td>Design Layout</td>
-         <td>2.1.1</td>
-         <td>Ensure all elements are placed and visible appropriately as per screen</td>
+         <td>Time Format (12/24 hr)</td>
+         <td>5.5</td>
+         <td>Ensure time is shown in the set format</td>
       </tr>
    </tbody>
 </table>
