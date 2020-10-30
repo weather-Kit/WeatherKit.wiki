@@ -30,7 +30,7 @@ WeatherKit uses OpenWeatherMap and Weatherbit APIs, a combination of the best AP
 <h3>Team Members / Skills Inventory</h3>
 <hr>
 
-* Trupti Dalia:  
+* Trupti Dalia:  .NET, .NET Core, C#, SQL, JavaScript, HTML, CSS, BootStrap, Team Player/Leader
 
 * Britney O’Dell: C#, HTML, JavaScript, ASP.NET, SQL, CSS 
 
@@ -48,11 +48,12 @@ Most meetings will occur either through Zoom or Teams.
 
 Will do both a recording and keeps notes about retrospectives and tasks. 
 
-Each team member attends all meeting, except for any special reason shared with the team.  
+Each team member attends all meetings, except for any special reason shared with the team.  
 
-Equal Commitment 
+<h3>Equal Commitment </h3>
+<hr>
 
-Trupti: I will give my best to the team ensuring I fulfil all duties and responsibilities assigned to me and helping team and team members achieve the goal. 
+Trupti: I will give my best to the team ensuring I fulfill all duties and responsibilities assigned to me and helping the team and team members achieve the goal. 
 
 Carl: I will give as much time as needed to fulfill all of my duties and responsibilities and remain available to help the team at all hours as long as I am not in-class, at work, or sleeping. 
 
@@ -60,8 +61,9 @@ Britney: I will ensure I complete all required tasks on-time and help with anyth
 
 Dylan: I will give my best to get my tasks done and want to be able to help my teammates if they are in trouble. Communication is key for me and I will be wanting to make sure to be at all meetings
 
-Conflict Management Plan 
+<h3>Conflict Management Plan</h3>
+<hr>
 
-If we have problems first go to team leader or communications, if they can’t solve the problem have an internal meeting with the whole group to solve the problem. If the problem is not solved after that go to the Teacher for help in the situation  
+If we have problems first go to the team leader or communications, if they can’t solve the problem have an internal meeting with the whole group to solve the problem. If the problem is not solved after that go to the Teacher for help in the situation  
 
  
