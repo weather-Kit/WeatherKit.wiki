@@ -26,7 +26,14 @@ User wants to check the weather forecast of current and other cities. On visitin
 
 ## Use Case Scenario 
 
-add img
+<ol>
+  <li>Select Location</li>
+  <li>View Weather Forecast</li>
+  <li>Add Location</li>
+  <li>Select Location</li>
+</ol>
+<br>
+<img src="https://github.com/weather-Kit/WeatherKit/blob/main/img/SRSDiagrams/UseCase-diagram.jpg" alt="use case scenario image">
 
 ## List of Steps
 
@@ -228,19 +235,23 @@ add img
    </tbody>
 </table>
 
-## Activity Diagram of the app: 
+## Activity Diagram
 
-add img
+<img src="https://github.com/weather-Kit/WeatherKit/blob/main/img/SRSDiagrams/ActivityDiagram%20-%20Part1.png" alt="activity diagram image">
 
-On fulfilling successful requirements for the launch, 
 
-add img
+<br>On fulfilling successful requirements for the launch, 
 
-## Class Diagrams 
+<br>
+<img src="https://github.com/weather-Kit/WeatherKit/blob/main/img/SRSDiagrams/ActivityDiagram%20-%20Part2.png" alt="activity diagram image after fulfilling launch requirements">
 
-## Sequence Diagram of the app: 
+## Class Diagrams
 
-add img
+<img src="https://github.com/weather-Kit/WeatherKit/blob/main/img/SRSDiagrams/ClassDiagram.jpg" alt="class diagram image">
+
+## Sequence Diagram
+
+<img src="https://github.com/weather-Kit/WeatherKit/blob/main/img/SRSDiagrams/weatherApp-sequence-diagram.jpeg" alt="sequence diagram image">
 
 [Team Charter](Team-Charter)
 
