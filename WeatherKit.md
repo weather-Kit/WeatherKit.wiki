@@ -252,7 +252,3 @@ User wants to check the weather forecast of current and other cities. On visitin
 ## Sequence Diagram
 
 <img src="https://github.com/weather-Kit/WeatherKit/blob/main/img/SRSDiagrams/weatherApp-sequence-diagram.jpeg" alt="sequence diagram image">
-
-[Team Charter](Team-Charter)
-
-
