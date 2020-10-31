@@ -55,13 +55,35 @@ add img
             <li>Design layout with weather details passed by API</li>
         </ol>
     </li>
-    <li>Select Location</li>
-    <li>Add Location</li>
-    <li>Settings</li>
+    <li>Select Location
+       <ol>
+           <li>Enter zip code or city name as location</li>
+           <li>Matching options listed as a drop-down</li>
+           <li>Select location from the available drop-down options</li>
+           <li>API call is made to access weather details for the location</li>
+           <li>Weather details are displayed</li>
+       </ol>
+    </li>
+    <li>Add Location
+       <ol>
+           <li>Enter zip code or city name as location</li>
+           <li>Matching options listed as a drop-down</li>
+           <li>Select location from the available drop-down options</li>
+           <li>Save the location for easy access to view weather details</li>
+       </ol>
+    </li>
+    <li>Settings
+       <ol>
+           <li>Preferred location</li>
+           <li>View Temperature in C, F, or both</li>
+           <li>Units in Imperial (F, mph, in), Metric (C, km/h, mm), or Hybrid (C, mph, mm)</li>
+           <li>Wind Direction Cardinal (N, S, E, W), or Degrees (0 – 360)</li>
+           <li>Time Format (12/24 hr)</li>
+       </ol>
+    </li>
     <li>Close app</li>
 </ol>
 
-Will finish the rest before Sunday
 ## Test Plan
 
 <table>
