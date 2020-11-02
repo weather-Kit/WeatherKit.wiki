@@ -193,24 +193,24 @@
    </thead>
    </tbody>
        <tr>
-         <td></td>
-         <td></td>
+         <td>2</td>
+         <td>Fill Out Team Charter</td>
+         <td>Done as a group</td> 
+       </tr>
+       <tr>
+         <td>1</td>
+         <td>Set Up Github Repository and Project</td>
          <td></td> 
        </tr>
        <tr>
-         <td></td>
-         <td></td>
+         <td>1</td>
+         <td>Weekly Status Report </td>
          <td></td> 
        </tr>
        <tr>
-         <td></td>
-         <td></td>
-         <td></td> 
-       </tr>
-       <tr>
-         <td></td>
-         <td></td>
-         <td></td> 
+         <td>1</td>
+         <td>Add Pages to GitHub Wiki</td>
+         <td>Everyone contributed, but individually</td> 
        </tr>
    </tbody>
 </table>
@@ -267,4 +267,4 @@
 </table>
 
 6. Team Retrospective
-
+We discussed a few things for our retrospective, but we were unsure whether this part needs to be filled out, as the template says: "This is not a form to be filled out". Since not very much happened and nothing went wrong in the first week, however, there wouldn't be much to put here anyways.
