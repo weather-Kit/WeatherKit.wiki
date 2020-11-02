@@ -205,12 +205,12 @@
        <tr>
          <td>1</td>
          <td>Weekly Status Report </td>
-         <td></td> 
+         <td>Discussed as a group</td> 
        </tr>
        <tr>
          <td>1</td>
          <td>Add Pages to GitHub Wiki</td>
-         <td>Everyone contributed, but individually</td> 
+         <td>Everyone contributed individually</td> 
        </tr>
    </tbody>
 </table>
