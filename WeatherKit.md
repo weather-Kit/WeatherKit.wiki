@@ -100,7 +100,7 @@ User wants to check the weather forecast of current and other cities. On visitin
      <th><strong>ID</strong></th>
      <th><strong>Tests</strong></th>
    </thead>
-   </tbody>
+   <tbody>
        <tr>
          <td>1</td>
          <td>Check internet is connected</td>
