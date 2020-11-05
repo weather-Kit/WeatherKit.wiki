@@ -1,4 +1,4 @@
-<table>
+<table noborder>
 <tr><td><h3>Team Name:</h3></td><td>Team WeatherKit</td></tr>
 <tr><td><h3>Team Members: </h3></td><td>Carl Nelson, Trupti Dalia, Britney O'Dell, Dylan York </td></tr>
 <tr><td><h3>Date:</h3></td><td>10/28/20</td></tr>
