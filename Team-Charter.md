@@ -1,7 +1,3 @@
-<style>
-td { border: none; }
-</style>
-
 <table>
 <tr><td><h3>Team Name:</h3></td><td>Team WeatherKit</td></tr>
 <tr><td><h3>Team Members: </h3></td><td>Carl Nelson, Trupti Dalia, Britney O'Dell, Dylan York </td></tr>
