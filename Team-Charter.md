@@ -10,7 +10,7 @@
 
 WeatherKit provides an easy way to access weather from anywhere using any device with the access of internet and a browser. WeatherKit is free to use and does not require any login. It stores the user preferences on the device, making it easy for future usage. 
 
-WeatherKit uses OpenWeatherMap and Weatherbit APIs, a combination of the best API’s to enhance user experience and functionality of WeatherKit. WeatherKit found many customers are used to a temperature unit and prefer to know temperature in same unit, despite another unit may be used locally. To facilitate this, WeatherKit provides a unique optional feature to show temperature in Celsius and Fahrenheit. 
+WeatherKit uses OpenWeatherMap, one of the best weather API’s to enhance user experience and functionality of WeatherKit. WeatherKit found many customers are used to a temperature unit and prefer to know temperature in same unit, despite another unit may be used locally. To facilitate this, WeatherKit provides a unique optional feature to show temperature in Celsius and Fahrenheit. 
 
 <h3>Team Management Plan</h3>
 <hr>
