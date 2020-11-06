@@ -257,7 +257,7 @@ User wants to check the weather forecast of current and other cities. On visitin
 
 ## State Diagram
 
-## CRC Diagrams
+## Class Collaborator Responsibilities (CRC)
 
 <table>
 <tr>
@@ -343,7 +343,7 @@ User wants to check the weather forecast of current and other cities. On visitin
 </tr>
 </table>
 
-## TOR Diagram
+## Task Object Responsibilities (TOR)
 
 |Task|Object|Responsibility|
 |-----|-------|--------------|
