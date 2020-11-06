@@ -256,3 +256,9 @@ User wants to check the weather forecast of current and other cities. On visitin
 ## Entity Relationship Diagram
 
 ## State Diagram
+
+## CRC Diagrams
+|ILocationService|
+--------|---------
+|Responsibilities|Collaborators|
+## TOR Diagrams
