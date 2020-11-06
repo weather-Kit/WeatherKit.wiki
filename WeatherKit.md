@@ -343,4 +343,13 @@ User wants to check the weather forecast of current and other cities. On visitin
 </tr>
 </table>
 
-## TOR Diagrams
+## TOR Diagram
+
+|Task|Object|Responsibility|
+|-----|-------|--------------|
+|Find matching locations|findLocations(locationInput)|Search for location, return location details|
+|Add location|addLocation(locationInput)|Add location to local data|
+|Read settings from local store|readSettings()|Reads cookies, returns user settings|
+|Write settings to local store|writeSettings(Settings)|Writes/updates cookies|
+|Gets locations from API|getLocations()|Queries API for locations, returns json list|
+|Gets weather from API|getWeather(location)|Queries API for location’s weather, returns json object representing weather|
