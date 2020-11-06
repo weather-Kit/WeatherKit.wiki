@@ -258,7 +258,89 @@ User wants to check the weather forecast of current and other cities. On visitin
 ## State Diagram
 
 ## CRC Diagrams
-|ILocationService|
---------|---------
-|Responsibilities|Collaborators|
+
+<table>
+<tr>
+  <th align="center" colspan="2">ILocationService</th>
+</tr>
+<tr>
+  <td align="center">Responsibilities</td>
+  <td align="center">Collaborators</td>
+</tr>
+<tr>
+  <td>Finds matching locations<br>Adds location</td>
+  <td>Location</td>
+</tr>
+</table>
+
+<table>
+<tr>
+  <th align="center" colspan="2">Location</th>
+</tr>
+<tr>
+  <td align="center">Responsibilities</td>
+  <td align="center">Collaborators</td>
+</tr>
+<tr>
+  <td>Holds the current location (name, zipcode)</td>
+  <td>ILocationService<br>IWeatherService</td>
+</tr>
+</table>
+
+<table>
+<tr>
+  <th align="center" colspan="3">WeatherDTO</th>
+</tr>
+<tr>
+  <td align="center">Responsibilities</td>
+  <td align="center">Collaborators</td>
+</tr>
+<tr>
+  <td>Holds weather details to display</td>
+  <td>IWeatherService</td>
+</tr>
+</table>
+
+<table>
+<tr>
+  <th align="center" colspan="3">ILocalDbOperations</th>
+</tr>
+<tr>
+  <td align="center">Responsibilities</td>
+  <td align="center">Collaborators</td>
+</tr>
+<tr>
+  <td>Reads settings from local store<br>Writes settings to local store</td>
+  <td>Settings</td>
+</tr>
+</table>
+
+<table>
+<tr>
+  <th align="center" colspan="3">Settings</th>
+</tr>
+<tr>
+  <td align="center">Responsibilities</td>
+  <td align="center">Collaborators</td>
+</tr>
+<tr>
+  <td>Holds current settings for weather display<br>(Unit type, temperature, time format, preferred location)</td>
+  <td>ILocalDbOperations<br>ILocationService</td>
+</tr>
+</table>
+
+<table>
+<tr>
+  <th align="center" colspan="3">IWeatherService</th>
+</tr>
+<tr>
+  <td align="center">Responsibilities</td>
+  <td align="center">Collaborators</td>
+</tr>
+<tr>
+  <td>Gets locations from API<br>Gets weather from API</td>
+  <td>Location<br>WeatherDTO</td>
+</tr>
+</table>
+
 ## TOR Diagrams
