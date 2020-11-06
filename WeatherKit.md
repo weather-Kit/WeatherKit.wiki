@@ -353,3 +353,13 @@ User wants to check the weather forecast of current and other cities. On visitin
 |Write settings to local store|writeSettings(Settings)|Writes/updates cookies|
 |Gets locations from API|getLocations()|Queries API for locations, returns json list|
 |Gets weather from API|getWeather(location)|Queries API for location’s weather, returns json object representing weather|
+
+
+
+
+## System Technical Requirements:
+**Technology used:** .Net Core 3.1, JavaScript, HTML, CSS,  <br/>
+**IDE:** Visual Studio, <br/>
+**Pre-Requisite:** Internet connection, browser (supports Chrome, Firefox, Edge) <br/>
+**Min RAM:**  <br/>
+**Local Data:** Cookies   <br/>
