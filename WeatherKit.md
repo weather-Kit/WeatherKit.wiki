@@ -247,7 +247,9 @@ User wants to check the weather forecast of current and other cities. On visitin
 
 ## Class Diagrams
 
-<img src="https://github.com/weather-Kit/WeatherKit/blob/main/img/SRSDiagrams/ClassDiagram.jpg" alt="class diagram image">
+<img src="https://github.com/weather-Kit/WeatherKit/blob/main/img/SRSDiagrams/weatherKitLibrary-ClassDiagram.jpg" alt="library class diagram image">
+
+<img src="https://github.com/weather-Kit/WeatherKit/blob/main/img/SRSDiagrams/weatherKitLibraryModels-ClassDiagram.jpg" alt="library models class diagram image">
 
 ## Sequence Diagram
 
@@ -255,7 +257,11 @@ User wants to check the weather forecast of current and other cities. On visitin
 
 ## Entity Relationship Diagram
 
+<img src="https://github.com/weather-Kit/WeatherKit/blob/main/img/SRSDiagrams/ERD%20Diagram.png" alt="entity relationship diagram image">
+
 ## State Diagram
+
+<img src="https://github.com/weather-Kit/WeatherKit/blob/main/img/SRSDiagrams/StateDiagram.PNG" alt="state diagram image">
 
 ## Class Collaborator Responsibilities (CRC)
 
