@@ -17,22 +17,22 @@
    </thead>
    </tbody>
        <tr>
-         <td>1.  <i>Lead</i></td>
+         <td>1.  Lead</td>
          <td>Trupti Dalia</td>
          <td>Carl Nelson</td> 
        </tr>
        <tr>
-         <td>2.  <i>Scribe / Documentation</i></td>
+         <td>2.  Scribe / Documentation</td>
          <td>Britney O’Dell</td>
          <td>Dylan York</td> 
        </tr>
        <tr>
-         <td>3.  <i>Communication</i></td>
+         <td>3.  Communication</td>
          <td>Dylan York</td>
          <td>Trupti Dalia</td> 
        </tr>
        <tr>
-         <td>4.  <i>Merge</i></td>
+         <td>4.  Merge</td>
          <td>Carl Nelson</td>
          <td>Britney O’Dell</td> 
        </tr>
