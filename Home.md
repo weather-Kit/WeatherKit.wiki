@@ -6,4 +6,4 @@ Welcome to the WeatherKit wiki!
 <br/>
 <a href="https://github.com/weather-Kit/WeatherKit/wiki/Week-1-Status-Report">Week 1 Status Report</a>
 <br/>
-<a href="https://github.com/weather-Kit/WeatherKit/wiki/Weekly-2-Status-Report">Week 2 Status Report</a>
+<a href="https://github.com/weather-Kit/WeatherKit/wiki/Week-2-Status-Report">Week 2 Status Report</a>
