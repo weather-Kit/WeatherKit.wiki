@@ -9,18 +9,6 @@
 
 **Staffing**
 
-Assigning Accountability is key to meeting goals and deadlines.  Never leave a meeting at which a task or deliverable has been discussed without ensuring someone has been assigned accountability.  Flexibility suggests that each sprint may require team members change roles for a sprint, and even rotate members in and out of the team.  It is best to keep these roles during the sprint unless something significant arises. 
-
-NOTE: These roles are for oversight. Members are not the people assigned to do these things, but to ensure that their domain is functioning correctly. 
-
-Task assignment may be done by everyone, but the accountable member ensures that all tasks are assigned.  Oversight of the communications domain may entail ensuring all documentation is submitted in the agreed upon format, i.e. Whitespace is a double space or a single tab.  This one subtle detail can bring about a costly waste of resources. 
-
-Make a new copy of this document for each Sprint. 
-
-Remember that in the Staffing table below the person assigned is not the person who does the task, but the person responsible for making sure that everything is in order and on time.  For example, my name appears in the Documentation slot.  That doesn’t mean I am going to do all of the documentation, that means I am going to ensure everyone has submitted their parts of the documentation correctly and on time. 
-
-EVERYONE IS EXPECTED TO CONTRIBUTE SOMETHING TO ALL PARTS OF THE PROJECT. 
-
 <table>
    <thead>
      <th>Roles</th>
@@ -30,8 +18,8 @@ EVERYONE IS EXPECTED TO CONTRIBUTE SOMETHING TO ALL PARTS OF THE PROJECT.
    </tbody>
        <tr>
          <td>1.  <i>Lead</i></td>
-         <td>Trupti Dalia </td>
-         <td>Carl Nelson </td> 
+         <td>Trupti Dalia</td>
+         <td>Carl Nelson</td> 
        </tr>
        <tr>
          <td>2.  <i>Scribe / Documentation</i></td>
@@ -67,19 +55,9 @@ EVERYONE IS EXPECTED TO CONTRIBUTE SOMETHING TO ALL PARTS OF THE PROJECT.
    </thead>
    </tbody>
        <tr>
-         <td></td>
-         <td></td>
-         <td></td> 
-         <td></td>
-         <td></td>
-         <td></td> 
-         <td></td>
-         <td></td>
-       </tr>
-       <tr>
-         <td></td>
-         <td></td>
-         <td></td> 
+         <td>1</td>
+         <td>Finish SRS documentation (Diagrams, Biz logic)</td>
+         <td>Initial SRS, Sequence diagram, Bus logic</td> 
          <td></td>
          <td></td>
          <td></td> 
@@ -87,8 +65,48 @@ EVERYONE IS EXPECTED TO CONTRIBUTE SOMETHING TO ALL PARTS OF THE PROJECT.
          <td></td>
        </tr>
        <tr>
+         <td>2</td>
+         <td>Design backend code</td>
+         <td>SRS, API Key</td> 
          <td></td>
          <td></td>
+         <td></td> 
+         <td></td>
+         <td></td>
+       </tr>
+       <tr>
+         <td>3</td>
+         <td>Design frontend</td>
+         <td>SRS</td> 
+         <td></td>
+         <td></td>
+         <td></td> 
+         <td></td>
+         <td></td> 
+       </tr>
+       <tr>
+         <td>4</td>
+         <td>Develop front end code</td>
+         <td>Design frontend</td> 
+         <td></td>
+         <td></td>
+         <td></td> 
+         <td></td>
+         <td></td> 
+       </tr>
+       <tr>
+         <td>5</td>
+         <td>Integrate front & back the app</td>
+         <td>Initial stage of frontend & backend</td> 
+         <td></td>
+         <td></td>
+         <td></td> 
+         <td></td>
+         <td></td> 
+       </tr>
+       <tr>
+         <td>6</td>
+         <td>Project documentation</td>
          <td></td> 
          <td></td>
          <td></td>
@@ -97,9 +115,19 @@ EVERYONE IS EXPECTED TO CONTRIBUTE SOMETHING TO ALL PARTS OF THE PROJECT.
          <td></td> 
        </tr>
        <tr>
+         <td>7</td>
+         <td>Test app thoroughly for all devices</td>
+         <td>Start of development</td> 
          <td></td>
          <td></td>
          <td></td> 
+         <td></td>
+         <td></td> 
+       </tr>
+       <tr>
+         <td>8</td>
+         <td>Publish the app</td>
+         <td>Test app thoroughly for all devices</td> 
          <td></td>
          <td></td>
          <td></td> 
@@ -108,7 +136,6 @@ EVERYONE IS EXPECTED TO CONTRIBUTE SOMETHING TO ALL PARTS OF THE PROJECT.
        </tr>
    </tbody>
 </table>
-
 
 2. Current Tasks
 <table>
@@ -122,18 +149,18 @@ EVERYONE IS EXPECTED TO CONTRIBUTE SOMETHING TO ALL PARTS OF THE PROJECT.
    </thead>
    </tbody>
        <tr>
-         <td></td> 
+         <td>3.1</td> 
+         <td>View Layouts</td>
          <td></td>
-         <td></td>
-         <td></td> 
+         <td>Dylan York</td> 
          <td></td>
          <td></td>
        </tr>
        <tr>
-         <td></td> 
+         <td>1.6.2</td> 
+         <td>Update all docs on Wiki (content)</td>
          <td></td>
-         <td></td>
-         <td></td> 
+         <td>Carl Nelson</td> 
          <td></td>
          <td></td>
        </tr>
@@ -167,32 +194,74 @@ EVERYONE IS EXPECTED TO CONTRIBUTE SOMETHING TO ALL PARTS OF THE PROJECT.
    </thead>
    </tbody>
        <tr>
-         <td></td>
-         <td></td>
-         <td></td> 
-         <td></td>
-         <td></td>
+         <td>P.1</td>
+         <td>Generate API Key</td>
+         <td>11/01/2020</td> 
+         <td>Trupti Dalia</td>
+         <td>Team Members</td>
        </tr>
        <tr>
-         <td></td>
-         <td></td>
-         <td></td> 
-         <td></td>
-         <td></td>
+         <td>6.1</td>
+         <td>Team Charter</td>
+         <td>10/29/2020</td>
+         <td>Team Members</td>
+         <td>Team Members</td>
        </tr>
        <tr>
-         <td></td>
-         <td></td>
-         <td></td> 
-         <td></td>
-         <td></td> 
+         <td>6.2</td>
+         <td>Week 1 Status report</td> 
+         <td>11/04/2020</td>
+         <td>Team Members</td>
+         <td>Team Members</td>
        </tr>
        <tr>
-         <td></td>
-         <td></td>
-         <td></td> 
-         <td></td>
-         <td></td> 
+         <td>6.3</td>
+         <td>Set up Github, Repo, Wiki</td>
+         <td>10/28/2020</td>
+         <td>Team Members</td>
+         <td>Team Members</td> 
+       </tr>
+       <tr>
+         <td>1.1</td>
+         <td>Class Diagram </td>
+         <td>11/05/2020</td>
+         <td>Trupti Dalia</td>
+         <td>Team Members</td>
+       </tr>
+       <tr>
+         <td>1.2</td>
+         <td>Entity Diagram</td>
+         <td>11/05/2020</td>
+         <td>Dylan York</td>
+         <td>Team Members</td>
+       </tr>
+       <tr>
+         <td>1.3</td>
+         <td>CRC, TOR Diagram</td> 
+         <td>11/05/2020</td>
+         <td>Carl Nelson</td>
+         <td>Team Members</td> 
+       </tr>
+       <tr>
+         <td>1.4</td>
+         <td>State Diagram</td>
+         <td>11/05/2020</td>
+         <td>Britney O'Dell</td>
+         <td>Team Members</td>
+       </tr>
+       <tr>
+         <td>1.5</td>
+         <td>System Tech Reqs</td>
+         <td>11/05/2020</td>
+         <td>Trupti, Carl, Britney</td>
+         <td>Team Members</td> 
+       </tr>
+       <tr>
+         <td>1.6.1</td>
+         <td>Update all docs on Wiki (images)</td>
+         <td>11/06/2020</td> 
+         <td>Britney O'Dell</td>
+         <td>Team Members</td> 
        </tr>
    </tbody>
 </table>
@@ -206,33 +275,58 @@ EVERYONE IS EXPECTED TO CONTRIBUTE SOMETHING TO ALL PARTS OF THE PROJECT.
    </thead>
    </tbody>
        <tr>
-         <td></td>
+         <td>2</td>
          <td>Fill Out Team Charter</td>
          <td></td> 
        </tr>
        <tr>
-         <td></td>
+         <td>1</td>
          <td>Set Up Github Repository and Project</td>
          <td></td> 
        </tr>
        <tr>
-         <td></td>
-         <td>Weekly Status Report </td>
+         <td>1</td>
+         <td>Weekly Status Report</td>
          <td></td> 
        </tr>
        <tr>
-         <td></td>
+         <td>1</td>
          <td>Add Pages to GitHub Wiki</td>
          <td></td> 
        </tr>
        <tr>
-         <td></td>
-         <td></td>
+         <td>1</td>
+         <td>Class Diagram</td>
          <td></td> 
        </tr>
        <tr>
-         <td></td>
-         <td></td>
+         <td>1</td>
+         <td>Entity Diagram</td>
+         <td></td> 
+       </tr>
+       <tr>
+         <td>.5</td>
+         <td>CRC, TOR Diagram</td>
+         <td></td> 
+       </tr>
+       <tr>
+         <td>.5</td>
+         <td>State Diagram</td>
+         <td></td> 
+       </tr>
+       <tr>
+         <td>.5</td>
+         <td>Updated Sequence diagram</td>
+         <td></td> 
+       </tr>
+       <tr>
+         <td>.5</td>
+         <td>Sys Tech Reqs</td>
+         <td></td> 
+       </tr>
+       <tr>
+         <td>.5</td>
+         <td>Update all docs on Wiki (images)</td>
          <td></td> 
        </tr>
    </tbody>
