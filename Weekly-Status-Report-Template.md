@@ -1,7 +1,7 @@
 
 # Weather Kit
 ### Team Members:	Carl Nelson, Trupti Dalia, Britney, Dylan York
-### 10/28/20
+### Date: 10/28/20
 ### Repository: https://github.com/weather-Kit/WeatherKit
 ### Wiki: https://github.com/weather-Kit/WeatherKit/wiki
 
