@@ -369,3 +369,4 @@
 
 6. Team Retrospective
 
+Work wrapped up on the preliminary architecture diagrams this week, with plenty of time to spare before the deadline. Frequent team meetings and check-ins with everyone ensured that everything went smoothly, and everyone got whatever help they needed to complete their individual work. We only had one problem (which really happened last week), and it was that our documents on Microsoft Teams weren't synced up with our documents here on Github. When team members grabbed the documents from Teams to turn in they were actually turning in old versions of everything. That problem has since been rectified, and all our documentation will be solely on Github from now on.
