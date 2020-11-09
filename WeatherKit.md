@@ -2,6 +2,21 @@
 
 WeatherKit is easy to use, lightweight, flexible application to view weather forecasts. Its continuous integration helps know the weather of any location(s) at any time in different units and formats.
 
+## Table of Contents
+<nav>
+ <a href="#usernarrative">User Narrative</a><br>
+ <a href="#testplan">Test Plan</a><br>
+ <a href="#activity">Activity Diagram</a><br>
+ <a href="#class">Class Diagram</a><br>
+ <a href="#sequence">Sequence Diagram</a><br>
+ <a href="#erd">ERD</a><br>
+ <a href="#state">State Diagram</a><br>
+ <a href="#crc">CRC</a><br>
+ <a href="#tor">TOR</a><br>
+ <a href="#techreqs">Technical Requirements</a><br>
+ <a href="#interface">Interface Designs</a><br>
+</nav>
+
 ## Scope 
 
 WeatherKit provides an easy way to access weather from anywhere using any device with the access of internet and a browser. WeatherKit is free to use and does not require any login. It stores the user preferences on the device, making it easy for future usage. 
@@ -13,7 +28,7 @@ In the next version, WeatherKit will store data centrally making it easy for use
 ## Project Details 
 
 ### User Narrative: 
-
+<div id="usernarrative"></div>
 **WeatherKit** is a way for users to check the weather forecast and other details in respect to the location. Temperature will be shown in Celsius and Fahrenheit along with rise and set time of sun and moon and other details. 
 
 Assumptions: 
@@ -92,7 +107,7 @@ User wants to check the weather forecast of current and other cities. On visitin
 </ol>
 
 ## Test Plan
-
+<div id="testplan"></div>
 <table>
    <thead>
      <th><strong>ID</strong></th>
@@ -236,7 +251,7 @@ User wants to check the weather forecast of current and other cities. On visitin
 </table>
 
 ## Activity Diagram
-
+<div id="activity"></div>
 <img src="https://github.com/weather-Kit/WeatherKit/blob/main/img/SRSDiagrams/ActivityDiagram%20-%20Part1.png" alt="activity diagram image">
 
 
@@ -246,25 +261,25 @@ User wants to check the weather forecast of current and other cities. On visitin
 <img src="https://github.com/weather-Kit/WeatherKit/blob/main/img/SRSDiagrams/ActivityDiagram%20-%20Part2.png" alt="activity diagram image after fulfilling launch requirements">
 
 ## Class Diagrams
-
+<div id="class"></div>
 <img src="https://github.com/weather-Kit/WeatherKit/blob/main/img/SRSDiagrams/weatherKitLibrary-ClassDiagram.jpg" alt="library class diagram image">
 
 <img src="https://github.com/weather-Kit/WeatherKit/blob/main/img/SRSDiagrams/weatherKitLibraryModels-ClassDiagram.jpg" alt="library models class diagram image">
 
 ## Sequence Diagram
-
+<div id="sequence"></div>
 <img src="https://github.com/weather-Kit/WeatherKit/blob/main/img/SRSDiagrams/weatherApp-sequence-diagram.jpeg" alt="sequence diagram image">
 
 ## Entity Relationship Diagram
-
+<div id="erd"></div>
 <img src="https://github.com/weather-Kit/WeatherKit/blob/main/img/SRSDiagrams/ERD%20Diagram.png" alt="entity relationship diagram image">
 
 ## State Diagram
-
+<div id="state"></div>
 <img src="https://github.com/weather-Kit/WeatherKit/blob/main/img/SRSDiagrams/StateDiagram.PNG" alt="state diagram image">
 
 ## Class Collaborator Responsibilities (CRC)
-
+<div id="crc"></div>
 <table>
 <tr>
   <th align="center" colspan="2">ILocationService</th>
@@ -350,6 +365,7 @@ User wants to check the weather forecast of current and other cities. On visitin
 </table>
 
 ## Task Object Responsibilities (TOR)
+<div id="tor"></div>
 
 |Task|Object|Responsibility|
 |-----|-------|--------------|
@@ -364,6 +380,7 @@ User wants to check the weather forecast of current and other cities. On visitin
 
 
 ## System Technical Requirements:
+<div id="techreqs"></div>
 **Technology used:** .Net Core 3.1, JavaScript, HTML, CSS,  <br/>
 **IDE:** Visual Studio, <br/>
 **Pre-Requisite:** Internet connection, browser (supports Chrome, Firefox, Edge) <br/>
@@ -371,5 +388,6 @@ User wants to check the weather forecast of current and other cities. On visitin
 **Local Data:** Cookies   <br/>
 
 ## Preliminary Interface Designs
+<div id="interface"></div>
 ![](https://github.com/weather-Kit/WeatherKit/blob/main/img/SRSDiagrams/Interface%201.png)
 ![](https://github.com/weather-Kit/WeatherKit/blob/main/img/SRSDiagrams/Interface%202.png)
