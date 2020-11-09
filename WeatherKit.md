@@ -279,7 +279,7 @@ User wants to check the weather forecast of current and other cities. On visitin
 
 <img src="https://github.com/weather-Kit/WeatherKit/blob/main/img/SRSDiagrams/StateDiagram.PNG" alt="state diagram image">
 
-## Class Collaborator Responsibilities (CRC)
+## Class Collaborator Responsibilities
 
 <table>
 <tr>
@@ -366,7 +366,7 @@ User wants to check the weather forecast of current and other cities. On visitin
 </table>
 
 
-## Task Object Responsibilities (TOR)
+## Task Object Responsibilities
 
 |Task|Object|Responsibility|
 |-----|-------|--------------|
