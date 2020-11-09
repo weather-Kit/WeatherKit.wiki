@@ -49,7 +49,7 @@ User wants to check the weather forecast of current and other cities. On visitin
   <li>Select Location</li>
 </ol>
 <br>
-<img src="https://github.com/weather-Kit/WeatherKit/blob/main/img/SRSDiagrams/UseCase-diagram.jpg" alt="use case scenario image">
+[[img/UseCase-diagram.jpg|alt=use case scenario image]]
 
 ## List of Steps
 
@@ -253,31 +253,31 @@ User wants to check the weather forecast of current and other cities. On visitin
 
 ## Activity Diagram
 
-<img src="https://github.com/weather-Kit/WeatherKit/blob/main/img/SRSDiagrams/ActivityDiagram%20-%20Part1.png" alt="activity diagram image">
+[[img/ActivityDiagram - Part1.png|alt=activity diagram image]]
 
 
 <br>On fulfilling successful requirements for the launch, 
 
 <br>
-<img src="https://github.com/weather-Kit/WeatherKit/blob/main/img/SRSDiagrams/ActivityDiagram%20-%20Part2.png" alt="activity diagram image after fulfilling launch requirements">
+[[img/ActivityDiagram - Part2.png|alt=activity diagram image after fulfilling launch requirements]]
 
 ## Class Diagrams
 
-<img src="https://github.com/weather-Kit/WeatherKit/blob/main/img/SRSDiagrams/weatherKitLibrary-ClassDiagram.jpg" alt="library class diagram image">
+[[img/weatherKitLibrary-ClassDiagram.jpg|alt=library class diagram image]]
 
-<img src="https://github.com/weather-Kit/WeatherKit/blob/main/img/SRSDiagrams/weatherKitLibraryModels-ClassDiagram.jpg" alt="library models class diagram image">
+[[img/weatherKitLibraryModels-ClassDiagram.jpg|alt=library models class diagram image]]
 
 ## Sequence Diagram
 
-<img src="https://github.com/weather-Kit/WeatherKit/blob/main/img/SRSDiagrams/weatherApp-sequence-diagram.jpeg" alt="sequence diagram image">
+[[img/weatherApp-sequence-diagram.jpeg|alt=sequence diagram image]]
 
 ## Entity Relationship Diagram
 
-<img src="https://github.com/weather-Kit/WeatherKit/blob/main/img/SRSDiagrams/ERD%20Diagram.png" alt="entity relationship diagram image">
+[[img/ERD Diagram.png|alt=entity relationship diagram image]]
 
 ## State Diagram
 
-<img src="https://github.com/weather-Kit/WeatherKit/blob/main/img/SRSDiagrams/StateDiagram.PNG" alt="state diagram image">
+[[img/StateDiagram.PNG|alt=state diagram image]]
 
 ## Class Collaborator Responsibilities Diagrams
 
@@ -389,5 +389,5 @@ User wants to check the weather forecast of current and other cities. On visitin
 
 ## Preliminary Interface Designs
 
-![](https://github.com/weather-Kit/WeatherKit/blob/main/img/SRSDiagrams/Interface%201.png)
-![](https://github.com/weather-Kit/WeatherKit/blob/main/img/SRSDiagrams/Interface%202.png)
+[[img/Interface 1.png|alt=home page design]]
+[[img/Interface 2.png|alt=weather page design]]
