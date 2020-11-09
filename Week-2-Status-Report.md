@@ -149,21 +149,38 @@
    </thead>
    </tbody>
        <tr>
-         <td>3.1</td> 
-         <td>View Layouts</td>
+         <td></td> 
          <td></td>
-         <td>Dylan York</td> 
+         <td></td>
+         <td></td> 
          <td></td>
          <td></td>
        </tr>
        <tr>
-         <td>1.6.2</td> 
-         <td>Update all docs on Wiki (content)</td>
+         <td></td> 
          <td></td>
-         <td>Carl Nelson</td> 
+         <td></td>
+         <td></td> 
          <td></td>
          <td></td>
        </tr>
+       <tr>
+         <td></td> 
+         <td></td>
+         <td></td>
+         <td></td> 
+         <td></td>
+         <td></td>
+       </tr>
+       <tr>
+         <td></td> 
+         <td></td>
+         <td></td>
+         <td></td> 
+         <td></td>
+         <td></td>
+       </tr>
+       
    </tbody>
 </table>
 
@@ -247,6 +264,20 @@
          <td>Britney O'Dell</td>
          <td>Team Members</td> 
        </tr>
+       <tr>
+         <td>1.6.2</td> 
+         <td>Update all docs on Wiki (content)</td>
+         <td>11/08/2020</td>
+         <td>Carl Nelson</td> 
+         <td>Team Members</td>
+       </tr>
+       <tr>
+         <td>3.1</td> 
+         <td>View Layouts</td>
+         <td>11/08/2020</td>
+         <td>Dylan York</td> 
+         <td></td>
+       </tr>
    </tbody>
 </table>
 
@@ -259,60 +290,70 @@
    </thead>
    </tbody>
        <tr>
-         <td>2</td>
+         <td>2:00</td>
          <td>Fill Out Team Charter</td>
          <td></td> 
        </tr>
        <tr>
-         <td>1</td>
+         <td>1:00</td>
          <td>Set Up Github Repository and Project</td>
          <td></td> 
        </tr>
        <tr>
-         <td>1</td>
+         <td>1:00</td>
          <td>Weekly Status Report</td>
          <td></td> 
        </tr>
        <tr>
-         <td>1</td>
+         <td>1:00</td>
          <td>Add Pages to GitHub Wiki</td>
          <td></td> 
        </tr>
        <tr>
-         <td>1</td>
+         <td>1:00</td>
          <td>Class Diagram</td>
          <td></td> 
        </tr>
        <tr>
-         <td>1</td>
+         <td>1:00</td>
          <td>Entity Diagram</td>
          <td></td> 
        </tr>
        <tr>
-         <td>.5</td>
+         <td>0:30</td>
          <td>CRC, TOR Diagram</td>
          <td></td> 
        </tr>
        <tr>
-         <td>.5</td>
+         <td>0:30</td>
          <td>State Diagram</td>
          <td></td> 
        </tr>
        <tr>
-         <td>.5</td>
+         <td>0:30</td>
          <td>Updated Sequence diagram</td>
          <td></td> 
        </tr>
        <tr>
-         <td>.5</td>
+         <td>0:30</td>
          <td>Sys Tech Reqs</td>
          <td></td> 
        </tr>
        <tr>
-         <td>.5</td>
+         <td>0.30</td>
          <td>Update all docs on Wiki (images)</td>
          <td></td> 
        </tr>
+       <tr>
+         <td>1:00</td> 
+         <td>Update all docs on Wiki (content)</td>
+         <td></td> 
+       </tr>
+       <tr>
+         <td>2:00</td> 
+         <td>View Layouts</td>
+         <td></td> 
+        </tr>
    </tbody>
 </table>
 
