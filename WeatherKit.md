@@ -4,7 +4,7 @@ WeatherKit is easy to use, lightweight, flexible application to view weather for
 
 ## Table of Contents
 - [Scope](#scope)
-- [User Narrative](#user-narrative-)
+- [User Narrative](#user-narrative)
 - [Use Case Scenario](#use-case-scenario)
 - [List of Steps](#list-of-steps)
 - [Test Plan](#test-plan)
@@ -28,7 +28,8 @@ In the next version, WeatherKit will store data centrally making it easy for use
 
 ## Project Details 
 
-### User Narrative: 
+### User Narrative
+
 <div id="usernarrative">
 **WeatherKit** is a way for users to check the weather forecast and other details in respect to the location. Temperature will be shown in Celsius and Fahrenheit along with rise and set time of sun and moon and other details. 
 
