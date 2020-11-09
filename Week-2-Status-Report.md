@@ -149,6 +149,13 @@
    </thead>
    </tbody>
        <tr>
+         <td>3.1</td> 
+         <td>View Layouts</td>
+         <td>50%</td>
+         <td>Dylan York</td> 
+         <td></td>
+       </tr>
+       <tr>
          <td></td> 
          <td></td>
          <td></td>
@@ -270,14 +277,7 @@
          <td>11/08/2020</td>
          <td>Carl Nelson</td> 
          <td>Team Members</td>
-       </tr>
-       <tr>
-         <td>3.1</td> 
-         <td>View Layouts</td>
-         <td>11/08/2020</td>
-         <td>Dylan York</td> 
-         <td></td>
-       </tr>
+       </tr>       
    </tbody>
 </table>
 
