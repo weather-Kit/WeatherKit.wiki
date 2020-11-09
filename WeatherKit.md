@@ -13,9 +13,9 @@ WeatherKit is easy to use, lightweight, flexible application to view weather for
 - [Sequence Diagram](#sequence-diagram)
 - [Entity Relationship Diagram](#entity-relationship-diagram)
 - [State Diagram](#state-diagram)
-- [Class Collaborator Responsibilities (CRC)](#class-collaborator-responsibilities--crc-)
-- [Task Object Responsibilities (TOR)](#task-object-responsibilities--tor-)
-- [System Technical Requirements](#system-technical-requirements-)
+- [Class Collaborator Responsibilities (CRC)](#class-collaborator-responsibilities)
+- [Task Object Responsibilities (TOR)](#task-object-responsibilities)
+- [System Technical Requirements](#system-technical-requirements)
 - [Preliminary Interface Designs](#preliminary-interface-designs)
 
 ## Scope 
@@ -376,7 +376,6 @@ User wants to check the weather forecast of current and other cities. On visitin
 |Gets locations from API|getLocations()|Queries API for locations, returns json list|
 |Gets weather from API|getWeather(location)|Queries API for location’s weather, returns json object representing weather|
 
-
 ## System Technical Requirements
 
 **Technology used:** .Net Core 3.1, JavaScript, HTML, CSS,  <br/>
@@ -386,5 +385,6 @@ User wants to check the weather forecast of current and other cities. On visitin
 **Local Data:** Cookies   <br/>
 
 ## Preliminary Interface Designs
+
 ![](https://github.com/weather-Kit/WeatherKit/blob/main/img/SRSDiagrams/Interface%201.png)
 ![](https://github.com/weather-Kit/WeatherKit/blob/main/img/SRSDiagrams/Interface%202.png)
