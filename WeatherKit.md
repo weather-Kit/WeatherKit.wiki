@@ -3,19 +3,21 @@
 WeatherKit is easy to use, lightweight, flexible application to view weather forecasts. Its continuous integration helps know the weather of any location(s) at any time in different units and formats.
 
 ## Table of Contents
-<nav>
- <a href="#usernarrative">User Narrative</a><br>
- <a href="#testplan">Test Plan</a><br>
- <a href="#activity">Activity Diagram</a><br>
- <a href="#class">Class Diagram</a><br>
- <a href="#sequence">Sequence Diagram</a><br>
- <a href="#erd">ERD</a><br>
- <a href="#state">State Diagram</a><br>
- <a href="#crc">CRC</a><br>
- <a href="#tor">TOR</a><br>
- <a href="#techreqs">Technical Requirements</a><br>
- <a href="#interface">Interface Designs</a><br>
-</nav>
+- [Scope](#scope)
+- [Project Details](#project-details)
+  * [User Narrative:](#user-narrative-)
+- [Use Case Scenario](#use-case-scenario)
+- [List of Steps](#list-of-steps)
+- [Test Plan](#test-plan)
+- [Activity Diagram](#activity-diagram)
+- [Class Diagrams](#class-diagrams)
+- [Sequence Diagram](#sequence-diagram)
+- [Entity Relationship Diagram](#entity-relationship-diagram)
+- [State Diagram](#state-diagram)
+- [Class Collaborator Responsibilities (CRC)](#class-collaborator-responsibilities--crc-)
+- [Task Object Responsibilities (TOR)](#task-object-responsibilities--tor-)
+- [System Technical Requirements:](#system-technical-requirements-)
+- [Preliminary Interface Designs](#preliminary-interface-designs)
 
 ## Scope 
 
