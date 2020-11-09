@@ -108,6 +108,7 @@ User wants to check the weather forecast of current and other cities. On visitin
 </ol>
 
 ## Test Plan
+
 <table>
    <thead>
      <th><strong>ID</strong></th>
@@ -259,27 +260,27 @@ User wants to check the weather forecast of current and other cities. On visitin
 
 <br>
 <img src="https://github.com/weather-Kit/WeatherKit/blob/main/img/SRSDiagrams/ActivityDiagram%20-%20Part2.png" alt="activity diagram image after fulfilling launch requirements">
-</div>
+
 ## Class Diagrams
-<div id="class">
+
 <img src="https://github.com/weather-Kit/WeatherKit/blob/main/img/SRSDiagrams/weatherKitLibrary-ClassDiagram.jpg" alt="library class diagram image">
 
 <img src="https://github.com/weather-Kit/WeatherKit/blob/main/img/SRSDiagrams/weatherKitLibraryModels-ClassDiagram.jpg" alt="library models class diagram image">
-</div>
+
 ## Sequence Diagram
-<div id="sequence">
+
 <img src="https://github.com/weather-Kit/WeatherKit/blob/main/img/SRSDiagrams/weatherApp-sequence-diagram.jpeg" alt="sequence diagram image">
-</div>
+
 ## Entity Relationship Diagram
-<div id="erd">
+
 <img src="https://github.com/weather-Kit/WeatherKit/blob/main/img/SRSDiagrams/ERD%20Diagram.png" alt="entity relationship diagram image">
-</div>
+
 ## State Diagram
-<div id="state">
+
 <img src="https://github.com/weather-Kit/WeatherKit/blob/main/img/SRSDiagrams/StateDiagram.PNG" alt="state diagram image">
-</div>
+
 ## Class Collaborator Responsibilities (CRC)
-<div id="crc">
+
 <table>
 <tr>
   <th align="center" colspan="2">ILocationService</th>
@@ -376,7 +377,7 @@ User wants to check the weather forecast of current and other cities. On visitin
 |Gets weather from API|getWeather(location)|Queries API for location’s weather, returns json object representing weather|
 
 
-## System Technical Requirements:
+## System Technical Requirements
 
 **Technology used:** .Net Core 3.1, JavaScript, HTML, CSS,  <br/>
 **IDE:** Visual Studio, <br/>
