@@ -28,7 +28,7 @@ In the next version, WeatherKit will store data centrally making it easy for use
 ## Project Details 
 
 ### User Narrative: 
-<div id="usernarrative"></div>
+<div id="usernarrative">
 **WeatherKit** is a way for users to check the weather forecast and other details in respect to the location. Temperature will be shown in Celsius and Fahrenheit along with rise and set time of sun and moon and other details. 
 
 Assumptions: 
@@ -38,7 +38,7 @@ Assumptions:
 3. User device’s browser has access to internet  
 
 User wants to check the weather forecast of current and other cities. On visiting the WeatherKit website, weather details of the current location are displayed. User can type any location name or zip code and select a preferred location from the drop-down of matching list. Weather details of that selected location will be displayed. User can request for any valid location and the weather details will be shown up. User can Add Locations to access weather easily at any given time without searching for location. User can set Settings/Preferences for preferred location, different units, time, and more formats. 
-
+</div>
 ## Use Case Scenario 
 
 <ol>
@@ -107,7 +107,7 @@ User wants to check the weather forecast of current and other cities. On visitin
 </ol>
 
 ## Test Plan
-<div id="testplan"></div>
+<div id="testplan">
 <table>
    <thead>
      <th><strong>ID</strong></th>
@@ -249,9 +249,9 @@ User wants to check the weather forecast of current and other cities. On visitin
       </tr>
    </tbody>
 </table>
-
+</div>
 ## Activity Diagram
-<div id="activity"></div>
+<div id="activity">
 <img src="https://github.com/weather-Kit/WeatherKit/blob/main/img/SRSDiagrams/ActivityDiagram%20-%20Part1.png" alt="activity diagram image">
 
 
@@ -259,27 +259,27 @@ User wants to check the weather forecast of current and other cities. On visitin
 
 <br>
 <img src="https://github.com/weather-Kit/WeatherKit/blob/main/img/SRSDiagrams/ActivityDiagram%20-%20Part2.png" alt="activity diagram image after fulfilling launch requirements">
-
+</div>
 ## Class Diagrams
-<div id="class"></div>
+<div id="class">
 <img src="https://github.com/weather-Kit/WeatherKit/blob/main/img/SRSDiagrams/weatherKitLibrary-ClassDiagram.jpg" alt="library class diagram image">
 
 <img src="https://github.com/weather-Kit/WeatherKit/blob/main/img/SRSDiagrams/weatherKitLibraryModels-ClassDiagram.jpg" alt="library models class diagram image">
-
+</div>
 ## Sequence Diagram
-<div id="sequence"></div>
+<div id="sequence">
 <img src="https://github.com/weather-Kit/WeatherKit/blob/main/img/SRSDiagrams/weatherApp-sequence-diagram.jpeg" alt="sequence diagram image">
-
+</div>
 ## Entity Relationship Diagram
-<div id="erd"></div>
+<div id="erd">
 <img src="https://github.com/weather-Kit/WeatherKit/blob/main/img/SRSDiagrams/ERD%20Diagram.png" alt="entity relationship diagram image">
-
+</div>
 ## State Diagram
-<div id="state"></div>
+<div id="state">
 <img src="https://github.com/weather-Kit/WeatherKit/blob/main/img/SRSDiagrams/StateDiagram.PNG" alt="state diagram image">
-
+</div>
 ## Class Collaborator Responsibilities (CRC)
-<div id="crc"></div>
+<div id="crc">
 <table>
 <tr>
   <th align="center" colspan="2">ILocationService</th>
@@ -363,9 +363,9 @@ User wants to check the weather forecast of current and other cities. On visitin
   <td>Location<br>WeatherDTO</td>
 </tr>
 </table>
-
+</div>
 ## Task Object Responsibilities (TOR)
-<div id="tor"></div>
+<div id="tor">
 
 |Task|Object|Responsibility|
 |-----|-------|--------------|
@@ -376,18 +376,19 @@ User wants to check the weather forecast of current and other cities. On visitin
 |Gets locations from API|getLocations()|Queries API for locations, returns json list|
 |Gets weather from API|getWeather(location)|Queries API for location’s weather, returns json object representing weather|
 
-
+</div>
 
 
 ## System Technical Requirements:
-<div id="techreqs"></div>
+<div id="techreqs">
 **Technology used:** .Net Core 3.1, JavaScript, HTML, CSS,  <br/>
 **IDE:** Visual Studio, <br/>
 **Pre-Requisite:** Internet connection, browser (supports Chrome, Firefox, Edge) <br/>
 **Min RAM:**  <br/>
 **Local Data:** Cookies   <br/>
-
+</div>
 ## Preliminary Interface Designs
-<div id="interface"></div>
+<div id="interface">
 ![](https://github.com/weather-Kit/WeatherKit/blob/main/img/SRSDiagrams/Interface%201.png)
 ![](https://github.com/weather-Kit/WeatherKit/blob/main/img/SRSDiagrams/Interface%202.png)
+</div>
