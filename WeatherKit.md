@@ -4,7 +4,7 @@ WeatherKit is easy to use, lightweight, flexible application to view weather for
 
 ## Table of Contents
 - [Scope](#scope)
-- [User Narrative:](#user-narrative-)
+- [User Narrative](#user-narrative-)
 - [Use Case Scenario](#use-case-scenario)
 - [List of Steps](#list-of-steps)
 - [Test Plan](#test-plan)
@@ -15,7 +15,7 @@ WeatherKit is easy to use, lightweight, flexible application to view weather for
 - [State Diagram](#state-diagram)
 - [Class Collaborator Responsibilities (CRC)](#class-collaborator-responsibilities--crc-)
 - [Task Object Responsibilities (TOR)](#task-object-responsibilities--tor-)
-- [System Technical Requirements:](#system-technical-requirements-)
+- [System Technical Requirements](#system-technical-requirements-)
 - [Preliminary Interface Designs](#preliminary-interface-designs)
 
 ## Scope 
@@ -108,7 +108,6 @@ User wants to check the weather forecast of current and other cities. On visitin
 </ol>
 
 ## Test Plan
-<div id="testplan">
 <table>
    <thead>
      <th><strong>ID</strong></th>
@@ -250,9 +249,9 @@ User wants to check the weather forecast of current and other cities. On visitin
       </tr>
    </tbody>
 </table>
-</div>
+
 ## Activity Diagram
-<div id="activity">
+
 <img src="https://github.com/weather-Kit/WeatherKit/blob/main/img/SRSDiagrams/ActivityDiagram%20-%20Part1.png" alt="activity diagram image">
 
 
@@ -364,9 +363,8 @@ User wants to check the weather forecast of current and other cities. On visitin
   <td>Location<br>WeatherDTO</td>
 </tr>
 </table>
-</div>
+
 ## Task Object Responsibilities (TOR)
-<div id="tor">
 
 |Task|Object|Responsibility|
 |-----|-------|--------------|
@@ -377,19 +375,15 @@ User wants to check the weather forecast of current and other cities. On visitin
 |Gets locations from API|getLocations()|Queries API for locations, returns json list|
 |Gets weather from API|getWeather(location)|Queries API for location’s weather, returns json object representing weather|
 
-</div>
-
 
 ## System Technical Requirements:
-<div id="techreqs">
+
 **Technology used:** .Net Core 3.1, JavaScript, HTML, CSS,  <br/>
 **IDE:** Visual Studio, <br/>
 **Pre-Requisite:** Internet connection, browser (supports Chrome, Firefox, Edge) <br/>
 **Min RAM:**  <br/>
 **Local Data:** Cookies   <br/>
-</div>
+
 ## Preliminary Interface Designs
-<div id="interface">
 ![](https://github.com/weather-Kit/WeatherKit/blob/main/img/SRSDiagrams/Interface%201.png)
 ![](https://github.com/weather-Kit/WeatherKit/blob/main/img/SRSDiagrams/Interface%202.png)
-</div>
