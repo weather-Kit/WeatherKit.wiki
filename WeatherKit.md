@@ -13,8 +13,8 @@ WeatherKit is easy to use, lightweight, flexible application to view weather for
 - [Sequence Diagram](#sequence-diagram)
 - [Entity Relationship Diagram](#entity-relationship-diagram)
 - [State Diagram](#state-diagram)
-- [Class Collaborator Responsibilities (CRC)](#class-collaborator-responsibilities)
-- [Task Object Responsibilities (TOR)](#task-object-responsibilities)
+- [Class Collaborator Responsibilities (CRC)](#class-collaborator-responsibilities-diagrams)
+- [Task Object Responsibilities (TOR)](#task-object-responsibilities-diagram)
 - [System Technical Requirements](#system-technical-requirements)
 - [Preliminary Interface Designs](#preliminary-interface-designs)
 
@@ -279,7 +279,7 @@ User wants to check the weather forecast of current and other cities. On visitin
 
 <img src="https://github.com/weather-Kit/WeatherKit/blob/main/img/SRSDiagrams/StateDiagram.PNG" alt="state diagram image">
 
-## Class Collaborator Responsibilities
+## Class Collaborator Responsibilities Diagrams
 
 <table>
 <tr>
@@ -366,7 +366,7 @@ User wants to check the weather forecast of current and other cities. On visitin
 </table>
 
 
-## Task Object Responsibilities
+## Task Object Responsibilities Diagram
 
 |Task|Object|Responsibility|
 |-----|-------|--------------|
