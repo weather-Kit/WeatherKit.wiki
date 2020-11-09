@@ -1,5 +1,5 @@
 <table>
-<tr><td><h3>Team Name:</h3></td><td>Team WeatherKit</td></tr>
+<tr><td><h3>Team Name:</h3></td><td>Team Thunder</td></tr>
 <tr><td><h3>Team Members: </h3></td><td>Carl Nelson, Trupti Dalia, Britney O'Dell, Dylan York </td></tr>
 <tr><td><h3>Date:</h3></td><td>10/28/20</td></tr>
 <tr><td><h3>Project Title:</h3></td><td>WeatherKit</td></tr>
