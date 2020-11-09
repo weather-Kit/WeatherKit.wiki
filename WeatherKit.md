@@ -365,6 +365,7 @@ User wants to check the weather forecast of current and other cities. On visitin
 </tr>
 </table>
 
+
 ## Task Object Responsibilities (TOR)
 
 |Task|Object|Responsibility|
@@ -376,6 +377,7 @@ User wants to check the weather forecast of current and other cities. On visitin
 |Gets locations from API|getLocations()|Queries API for locations, returns json list|
 |Gets weather from API|getWeather(location)|Queries API for location’s weather, returns json object representing weather|
 
+
 ## System Technical Requirements
 
 **Technology used:** .Net Core 3.1, JavaScript, HTML, CSS,  <br/>
@@ -383,6 +385,7 @@ User wants to check the weather forecast of current and other cities. On visitin
 **Pre-Requisite:** Internet connection, browser (supports Chrome, Firefox, Edge) <br/>
 **Min RAM:**  <br/>
 **Local Data:** Cookies   <br/>
+
 
 ## Preliminary Interface Designs
 
