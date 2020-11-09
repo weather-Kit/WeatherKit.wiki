@@ -4,8 +4,7 @@ WeatherKit is easy to use, lightweight, flexible application to view weather for
 
 ## Table of Contents
 - [Scope](#scope)
-- [Project Details](#project-details)
-  * [User Narrative:](#user-narrative-)
+- [User Narrative:](#user-narrative-)
 - [Use Case Scenario](#use-case-scenario)
 - [List of Steps](#list-of-steps)
 - [Test Plan](#test-plan)
