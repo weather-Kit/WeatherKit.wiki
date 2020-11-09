@@ -369,3 +369,7 @@ User wants to check the weather forecast of current and other cities. On visitin
 **Pre-Requisite:** Internet connection, browser (supports Chrome, Firefox, Edge) <br/>
 **Min RAM:**  <br/>
 **Local Data:** Cookies   <br/>
+
+## Preliminary Interface Designs
+![](https://github.com/weather-Kit/WeatherKit/blob/main/img/SRSDiagrams/Interface%201.png)
+![](https://github.com/weather-Kit/WeatherKit/blob/main/img/SRSDiagrams/Interface%202.png)
