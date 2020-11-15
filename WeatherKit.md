@@ -6,6 +6,7 @@ WeatherKit is easy to use, lightweight, flexible application to view weather for
 - [Scope](#scope)
 - [User Narrative](#user-narrative)
 - [Use Case Scenario](#use-case-scenario)
+- [System Technical Specification](#system-technical-specification)
 - [List of Steps](#list-of-steps)
 - [Test Plan](#test-plan)
 - [Activity Diagram](#activity-diagram)
@@ -51,6 +52,17 @@ User wants to check the weather forecast of current and other cities. On visitin
 </ol>
 <br>
 [[img/UseCase-diagram.jpg|alt=use case scenario image]]
+
+## System Technical Specification
+
+\#|Requirement|Test
+--|-----------|----
+1|When the WeatherKit URL receives a request for the app, the system responds with the app entry point.|App homepage is displayed when request is received
+2|The system presents weather details for the current location|Weather details are displayed on home page
+3|The system presents a way to enter location information|Location input fields displayed on home page
+4|The system presents weather details for a user-specified location|Weather details are displayed when new location selected
+5|The system presents a way for the user to save location information for future visits|Save location button displayed on page
+6|System presents a way for the user to set preferences for location and units.|Options panel displayed on page
 
 ## List of Steps
 
