@@ -16,6 +16,7 @@ WeatherKit is easy to use, lightweight, flexible application to view weather for
 - [Class Collaborator Responsibilities (CRC)](#class-collaborator-responsibilities-diagrams)
 - [Task Object Responsibilities (TOR)](#task-object-responsibilities-diagram)
 - [System Technical Requirements](#system-technical-requirements)
+- [API Calls](#api-calls)
 - [Preliminary Interface Designs](#preliminary-interface-designs)
 
 ## Scope 
@@ -386,6 +387,17 @@ User wants to check the weather forecast of current and other cities. On visitin
 **Min RAM:**  <br/>
 **Local Data:** Cookies   <br/>
 
+## API Calls
+
+There are four different possible API calls that can be made by WeatherKit. Which one is used depends on what information is gathered from the user.<br><br>
+If geolocation data can be gathered from the user's browser or mobile device, a call can be made requesting the weather for the given longitude and latitude:<br>
+`api.openweathermap.org/data/2.5/weather?lat={lat}&lon={lon}&appid={API key}`<br><br>
+If the user enters a zip code into the input form, a call will be made requesting the weather for the given code:<br>
+`api.openweathermap.org/data/2.5/weather?zip={zip code}&appid={API key}`<br><br>
+If the user opts to enter a city and state instead:<br>
+`api.openweathermap.org/data/2.5/weather?q={city name},{state code}&appid={API key}`<br><br>
+If the user enters only a city and nothing else, then a query can still be made, but it may not be accurate if there are multiple cities by that name. This is not preferred, and may not be supported in the future (unless a search function is later implemented):<br>
+`api.openweathermap.org/data/2.5/weather?q={city name}&appid={API key}`<br>
 
 ## Preliminary Interface Designs
 
