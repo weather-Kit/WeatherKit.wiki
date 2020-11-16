@@ -411,6 +411,10 @@ If the user opts to enter a city and state instead:<br>
 If the user enters only a city and nothing else, then a query can still be made, but it may not be accurate if there are multiple cities by that name. This is not preferred, and may not be supported in the future (unless a search function is later implemented):<br>
 `api.openweathermap.org/data/2.5/weather?q={city name}&appid={API key}`<br>
 
+## Models
+
+[[img/applicationModels.PNG|alt=application Models image]]
+
 ## Preliminary Interface Designs
 
 [[img/Interface 1.png|alt=home page design]]
