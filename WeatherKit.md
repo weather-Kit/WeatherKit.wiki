@@ -18,6 +18,7 @@ WeatherKit is easy to use, lightweight, flexible application to view weather for
 - [Task Object Responsibilities (TOR)](#task-object-responsibilities-diagram)
 - [System Technical Requirements](#system-technical-requirements)
 - [API Calls](#api-calls)
+- [Models](#models)
 - [Preliminary Interface Designs](#preliminary-interface-designs)
 
 ## Scope 
