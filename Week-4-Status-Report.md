@@ -181,10 +181,10 @@
          <td></td>
        </tr>
        <tr>
-         <td></td>
-         <td></td>
-         <td></td>
-         <td></td>
+         <td>2.4</td>
+         <td>Settings back-end code</td>
+         <td>10%</td>
+         <td>Trupti Dalia</td>
          <td></td>
          <td></td>
        </tr>
