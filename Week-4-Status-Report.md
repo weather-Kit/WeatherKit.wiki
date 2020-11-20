@@ -311,68 +311,68 @@
    </thead>
    </tbody>
        <tr>
-         <td>2:00</td>
-         <td>Fill Out Team Charter</td>
-         <td></td> 
-       </tr>
-       <tr>
-         <td>1:00</td>
-         <td>Set Up Github Repository and Project</td>
-         <td></td> 
-       </tr>
-       <tr>
          <td>1:00</td>
          <td>Weekly Status Report</td>
          <td></td> 
        </tr>
        <tr>
-         <td>1:00</td>
-         <td>Add Pages to GitHub Wiki</td>
-         <td></td> 
+         <td>2:00</td>
+         <td>Discussed Front End Functionality</td>
+         <td></td>
        </tr>
        <tr>
          <td>1:00</td>
-         <td>Class Diagram</td>
+         <td>API implementation to get weather</td>
          <td></td> 
        </tr>
        <tr>
          <td>1:00</td>
-         <td>Entity Diagram</td>
+         <td>Discussed geolocation implementation</td>
          <td></td> 
        </tr>
        <tr>
-         <td>0:30</td>
-         <td>CRC, TOR Diagram</td>
+         <td>1:00</td>
+         <td>Json de-serialization</td>
          <td></td> 
        </tr>
        <tr>
-         <td>0:30</td>
-         <td>State Diagram</td>
+         <td>1:00</td>
+         <td>Front end design work</td>
          <td></td> 
        </tr>
        <tr>
-         <td>0:30</td>
-         <td>Updated Sequence diagram</td>
+         <td>2:00</td>
+         <td>Add .gitignore, remove ignored files</td>
          <td></td> 
        </tr>
        <tr>
-         <td>0:30</td>
-         <td>Sys Tech Reqs</td>
+         <td>1:00</td>
+         <td>Discuss and update status report</td>
          <td></td> 
        </tr>
        <tr>
-         <td>0.30</td>
-         <td>Update all docs on Wiki (images)</td>
+         <td></td>
+         <td></td>
          <td></td> 
        </tr>
        <tr>
-         <td>1:00</td> 
-         <td>Update all docs on Wiki (content)</td>
+         <td></td>
+         <td></td>
          <td></td> 
        </tr>
        <tr>
-         <td>2:00</td> 
-         <td>View Layouts</td>
+         <td></td>
+         <td></td>
+         <td></td> 
+       </tr>
+       <tr>
+         <td></td> 
+         <td></td>
+         <td></td> 
+       </tr>
+       <tr>
+         <td></td> 
+         <td></td>
          <td></td> 
         </tr>
    </tbody>
@@ -391,13 +391,13 @@
    </thead>
    </tbody>
        <tr>
-         <td></td>
-         <td></td> 
-         <td></td>
-         <td></td>
-         <td></td> 
-         <td></td>
-         <td></td>
+         <td>Extraneous VS files in repository, causing merge problems</td>
+         <td>Carl Nelson, Trupti Dalia</td> 
+         <td>Lack of a .gitignore</td>
+         <td>Googled</td>
+         <td>Found a premade .gitignore for VS files, manually removed ignored files from repo.</td> 
+         <td>No</td>
+         <td>Everyone needs to pull latest changes from unstable branch</td>
        </tr>
        <tr>
          <td></td>
