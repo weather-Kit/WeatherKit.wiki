@@ -154,6 +154,31 @@
          <td>50%</td>
          <td>Dylan York</td> 
          <td></td>
+         <td></td>
+       </tr>
+       <tr>
+         <td>2.1</td> 
+         <td>GetWeather() API calls</td>
+         <td>75%</td>
+         <td>Trupti Dalia</td> 
+         <td></td>
+         <td></td>
+       </tr>
+       <tr>
+         <td>2.2</td> 
+         <td>LocationService</td>
+         <td>25%</td>
+         <td>Carl Nelson</td> 
+         <td></td>
+         <td></td>
+       </tr>
+       <tr>
+         <td>2.3</td> 
+         <td>Models</td>
+         <td>50%</td>
+         <td>Britney O'Dell</td> 
+         <td></td>
+         <td></td>
        </tr>
        <tr>
          <td></td> 
@@ -163,31 +188,6 @@
          <td></td>
          <td></td>
        </tr>
-       <tr>
-         <td></td> 
-         <td></td>
-         <td></td>
-         <td></td> 
-         <td></td>
-         <td></td>
-       </tr>
-       <tr>
-         <td></td> 
-         <td></td>
-         <td></td>
-         <td></td> 
-         <td></td>
-         <td></td>
-       </tr>
-       <tr>
-         <td></td> 
-         <td></td>
-         <td></td>
-         <td></td> 
-         <td></td>
-         <td></td>
-       </tr>
-       
    </tbody>
 </table>
 
