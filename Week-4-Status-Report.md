@@ -157,14 +157,6 @@
          <td></td>
        </tr>
        <tr>
-         <td>2.1</td> 
-         <td>GetWeather() API calls</td>
-         <td>80%</td>
-         <td>Trupti Dalia</td> 
-         <td>De-serializing Json object to model</td>
-         <td></td>
-       </tr>
-       <tr>
          <td>2.2</td> 
          <td>LocationService</td>
          <td>50%</td>
@@ -181,10 +173,18 @@
          <td></td>
        </tr>
        <tr>
-         <td>2.4</td>
-         <td>Settings back-end code</td>
-         <td>10%</td>
-         <td>Trupti Dalia</td>
+         <td>2.4.1</td>
+         <td>Integrate Cookie with Setting</td>
+         <td>20%</td>
+         <td>Carl Nelson</td>
+         <td></td>
+         <td></td>
+       </tr>
+       <tr>
+         <td>2.1.1</td> 
+         <td>De-serializing GetWeather() API Json object to model</td>
+         <td>20%</td>
+         <td>Britney O'Dell</td> 
          <td></td>
          <td></td>
        </tr>
@@ -298,6 +298,22 @@
          <td>11/15/2020</td>
          <td>Britney O'Dell</td> 
          <td>Team Members</td>
+       </tr>
+       <tr>
+         <td>2.1</td> 
+         <td>GetWeather() API calls</td>
+         <td>11/17/2020</td>
+         <td>Trupti Dalia</td> 
+         <td>Team Members</td>
+         <td></td>
+       </tr>
+       <tr>
+         <td>2.4</td>
+         <td>Settings back-end code</td>
+         <td>11/19/2020</td>
+         <td>Trupti Dalia</td>
+         <td>Team Members</td>
+         <td></td>
        </tr>
    </tbody>
 </table>
