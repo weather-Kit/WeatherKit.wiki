@@ -188,6 +188,22 @@
          <td></td>
          <td></td>
        </tr>
+       <tr>
+         <td>3.1.1</td> 
+         <td>Index View</td>
+         <td>80%</td>
+         <td>Britney O'Dell</td> 
+         <td>Britney took over from Dylan to help and make it work.</td>
+         <td>Team Members</td>
+       </tr>
+       <tr>
+         <td>3.1.2</td> 
+         <td>Forecast View</td>
+         <td>10%</td>
+         <td>Dylan York</td> 
+         <td>Lack of knowledge of Razor pages, MVC architecture</td>
+         <td></td>
+       </tr>
    </tbody>
 </table>
 
