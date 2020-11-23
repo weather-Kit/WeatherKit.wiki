@@ -462,3 +462,4 @@
 </table>
 
 6. Team Retrospective
+This week we all continued working on our own assigned modules, but we ran into a problem very quickly, as soon as we started to merge features into the unstable branch. We were getting merge conflicts with up to 40+ files! It turned out that Visual Studios keeps a large amount of cache files and other miscellaneous configuration files that are different for everyone's VS installations. So, this week, we discovered the importance and usefulness of having a good .gitignore file. Now that that problem has been solved, it should be much easier to merge changes as we complete more of the project.
