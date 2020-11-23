@@ -409,3 +409,4 @@
 </table>
 
 6. Team Retrospective
+Not too much to report for this week. Now that the design documentation is largely complete, everyone was assigned parts of the coding work-to-be-done, and everyone mostly did their own individual work for the rest of the week. We'll see what happens when we start trying to fit the pieces together.
