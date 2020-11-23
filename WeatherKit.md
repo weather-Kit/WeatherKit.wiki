@@ -402,7 +402,7 @@ User wants to check the weather forecast of current and other cities. On visitin
 
 ## API Calls
 
-There are four different possible API calls that can be made by WeatherKit. Which one is used depends on what information is gathered from the user.<br><br>
+There are four different possible API calls that can be made by WeatherKit. Which one is used depends on what information is gathered from the user.<br>Sample JSON response and fields can be found here: [(link)](https://openweathermap.org/current#current_JSON).<br>
 If geolocation data can be gathered from the user's browser or mobile device, a call can be made requesting the weather for the given longitude and latitude:<br>
 `api.openweathermap.org/data/2.5/weather?lat={lat}&lon={lon}&appid={API key}`<br><br>
 If the user enters a zip code into the input form, a call will be made requesting the weather for the given code:<br>
