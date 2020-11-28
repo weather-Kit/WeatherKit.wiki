@@ -1,7 +1,7 @@
 
 # Weather Kit
 ### Team Members:	Carl Nelson, Trupti Dalia, Britney O'Dell, Dylan York
-### Date: 11/20/20
+### Date: 11/28/20
 ### Repository: https://github.com/weather-Kit/WeatherKit
 ### Wiki: https://github.com/weather-Kit/WeatherKit/wiki
 
@@ -462,3 +462,4 @@
 </table>
 
 6. Team Retrospective
+This week was all about trying to get the basics of the app working and testable. While the holiday definitely slowed down work, we started to get the first pieces of the app up and running, like JSON de-serialization and displaying the contents of the Forecast model on a view. Not much else to talk about this week due to the aforementioned holiday, however.
