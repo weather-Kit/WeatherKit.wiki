@@ -159,32 +159,16 @@
        <tr>
          <td>2.2</td> 
          <td>LocationService</td>
-         <td>50%</td>
+         <td>80%</td>
          <td>Carl Nelson</td> 
          <td>Need a loading page to get geolocation data/cookies</td>
          <td></td>
        </tr>
        <tr>
-         <td>2.3</td> 
-         <td>Models</td>
-         <td>50%</td>
-         <td>Britney O'Dell</td> 
-         <td></td>
-         <td></td>
-       </tr>
-       <tr>
          <td>2.4.1</td>
          <td>Integrate Cookie with Setting</td>
-         <td>20%</td>
+         <td>80%</td>
          <td>Carl Nelson</td>
-         <td></td>
-         <td></td>
-       </tr>
-       <tr>
-         <td>2.1.1</td> 
-         <td>De-serializing GetWeather() API Json object to model</td>
-         <td>20%</td>
-         <td>Britney O'Dell</td> 
          <td></td>
          <td></td>
        </tr>
@@ -201,7 +185,7 @@
          <td>Forecast View</td>
          <td>10%</td>
          <td>Dylan York</td> 
-         <td>Lack of knowledge of Razor pages, MVC architecture</td>
+         <td></td>
          <td></td>
        </tr>
    </tbody>
@@ -331,6 +315,38 @@
          <td>Team Members</td>
          <td></td>
        </tr>
+       <tr>
+         <td>2.1.1</td> 
+         <td>De-serializing GetWeather() API Json object to model</td>
+         <td>11/25/2020</td>
+         <td>Britney O'Dell</td> 
+         <td>Team Members</td>
+         <td></td>
+       </tr>
+       <tr>
+         <td>2.1.2</td> 
+         <td>Implement Weather API calls as a service</td>
+         <td>11/23/2020</td>
+         <td>Trupti Dalia</td> 
+         <td>Team Members</td>
+         <td></td>
+       </tr>
+       <tr>
+         <td>2.1.3</td> 
+         <td>Parse API JSON to C# readable format</td>
+         <td>11/23/2020</td>
+         <td>Trupti Dalia</td> 
+         <td>Team Members</td>
+         <td></td>
+       </tr>
+       <tr>
+         <td>2.3</td> 
+         <td>Models</td>
+         <td>11/27/2020</td>
+         <td>Britney O'Dell</td> 
+         <td></td>
+         <td></td>
+       </tr>
    </tbody>
 </table>
 
@@ -383,8 +399,8 @@
          <td></td> 
        </tr>
        <tr>
-         <td></td>
-         <td></td>
+         <td>1:00</td>
+         <td>Discuss and update status report</td>
          <td></td> 
        </tr>
        <tr>
@@ -422,15 +438,6 @@
      <th>Plan</th>
    </thead>
    </tbody>
-       <tr>
-         <td>Extraneous VS files in repository, causing merge problems</td>
-         <td>Carl Nelson, Trupti Dalia</td> 
-         <td>Lack of a .gitignore</td>
-         <td>Googled</td>
-         <td>Found a premade .gitignore for VS files, manually removed ignored files from repo.</td> 
-         <td>No</td>
-         <td>Everyone needs to pull latest changes from unstable branch</td>
-       </tr>
        <tr>
          <td></td>
          <td></td> 
