@@ -305,7 +305,6 @@
          <td>11/17/2020</td>
          <td>Trupti Dalia</td> 
          <td>Team Members</td>
-         <td></td>
        </tr>
        <tr>
          <td>2.4</td>
@@ -313,7 +312,6 @@
          <td>11/19/2020</td>
          <td>Trupti Dalia</td>
          <td>Team Members</td>
-         <td></td>
        </tr>
        <tr>
          <td>2.1.1</td> 
@@ -321,7 +319,6 @@
          <td>11/25/2020</td>
          <td>Britney O'Dell</td> 
          <td>Team Members</td>
-         <td></td>
        </tr>
        <tr>
          <td>2.1.2</td> 
@@ -329,7 +326,6 @@
          <td>11/23/2020</td>
          <td>Trupti Dalia</td> 
          <td>Team Members</td>
-         <td></td>
        </tr>
        <tr>
          <td>2.1.3</td> 
@@ -337,15 +333,13 @@
          <td>11/23/2020</td>
          <td>Trupti Dalia</td> 
          <td>Team Members</td>
-         <td></td>
        </tr>
        <tr>
          <td>2.3</td> 
          <td>Models</td>
          <td>11/27/2020</td>
          <td>Britney O'Dell</td> 
-         <td></td>
-         <td></td>
+         <td>Team Members</td>
        </tr>
    </tbody>
 </table>
