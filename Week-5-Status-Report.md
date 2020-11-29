@@ -469,4 +469,4 @@
 </table>
 
 6. Team Retrospective
-This week was all about trying to get the basics of the app working and testable. While the holiday definitely slowed down work, we started to get the first pieces of the app up and running, like JSON de-serialization and displaying the contents of the Forecast model on a view. Not much else to talk about this week due to the aforementioned holiday, however.
+This week was a progressive week. We were able to add/improve few more backend functionality to the application. Frontend development is also in progress. Some of our biggest development achievements for this week are UI for Setting, backend for Setting, Cookie management, parsing Unix timestamp to C# DateTime.   
