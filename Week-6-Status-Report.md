@@ -157,34 +157,34 @@
          <td></td>
        </tr>
        <tr>
-         <td>2.2</td> 
-         <td>LocationService</td>
-         <td>95%</td>
-         <td>Carl Nelson</td> 
-         <td>Need to integrate geolocation feature</td>
-         <td></td>
-       </tr>
-       <tr>
-         <td>2.4.1</td>
-         <td>Integrate Cookie with Setting</td>
-         <td>80%</td>
-         <td>Carl Nelson</td>
-         <td></td>
-         <td></td>
-       </tr>
-       <tr>
-         <td>3.1.1</td> 
-         <td>Index View</td>
-         <td>80%</td>
-         <td>Britney O'Dell</td> 
-         <td>Britney took over from Dylan to help and make it work.</td>
-         <td>Team Members</td>
-       </tr>
-       <tr>
          <td>3.1.2</td> 
          <td>Forecast View</td>
          <td>25%</td>
          <td>Dylan York</td> 
+         <td></td>
+         <td></td>
+        </tr>
+        <tr>
+         <td>2.2.2</td> 
+         <td>LocationService</td>
+         <td>0%</td>
+         <td>Trupti Dalia</td> 
+         <td>Need to integrate geolocation feature in main.</td>
+         <td></td>
+       </tr>
+       <tr>
+         <td></td>
+         <td></td>
+         <td></td>
+         <td></td>
+         <td></td>
+         <td></td>
+       </tr>
+       <tr>
+         <td></td> 
+         <td></td>
+         <td></td>
+         <td></td> 
          <td></td>
          <td></td>
        </tr>
@@ -357,7 +357,7 @@
        </tr>
         <tr>
          <td>3.1.1.1</td> 
-         <td>Search matching location drop down</td>
+         <td>Display matching location(s) in a drop down</td>
          <td>12/05/2020</td>
          <td>Britney O'Dell</td> 
          <td>Team Members</td>
@@ -480,6 +480,21 @@
          <td></td>
          <td></td> 
         </tr>
+       <tr>
+         <td></td> 
+         <td></td>
+         <td></td> 
+        </tr>
+       <tr>
+         <td></td> 
+         <td></td>
+         <td></td> 
+        </tr>
+       <tr>
+         <td></td> 
+         <td></td>
+         <td></td> 
+        </tr>
    </tbody>
 </table>
 
@@ -526,5 +541,5 @@
    </tbody>
 </table>
 
-6. Team Retrospective
+6. Team Retrospective: 
 This week we integrated all bits and peices of various features resulting in grand progress of the application. We added new features like show temperature in Celsius and Farenheit at once, display a drop down of matching location on user input, get GeoLocation, and improved mainly cookie data persistence, error handling, and so on. For ease to work and test backend results, a debug version of the forecast view is created. Frontend development for the forecast view is in progress.
