@@ -285,7 +285,7 @@ User wants to check the weather forecast of current and other cities. On visitin
 
 ## Entity Relationship Diagram
 
-[[img/ERD Diagram.png|alt=entity relationship diagram image]]
+[[img/ERD_Diagram.png|alt=entity relationship diagram image]]
 
 ## State Diagram
 
