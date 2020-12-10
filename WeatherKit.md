@@ -58,14 +58,13 @@ User wants to check the weather forecast of current and other cities. On visitin
 
 \#|Requirement|Test
 --|-----------|----
-1|When the WeatherKit URL receives a request for the app, the system responds with the app entry point.|App homepage is displayed when request is received
-2|The system displays weather details for the current location|Weather details are displayed on home page
-3|The system presents a way to enter location information|Location input fields displayed on home page
-4|The system displays weather details for a new location|Weather details are displayed on home page when new location selected or zip code is entered
-5|System presents a way for the user to set preferences for time format and temp units.|Settings link displayed on navigation bar
+1|When the WeatherKit URL receives a request for the app, the system responds with the app entry point.|App homepage is displayed when request is received.
+2|The system displays weather details for the current location.|Weather details are displayed on home page.
+3|The system presents a way to enter location information.|Location input fields displayed on home page.
+4|The system displays weather details for a new location.|Weather details are displayed on home page when new location selected or zip code is entered.
+5|System presents a way for the user to set preferences for time format and temp units.|Settings link displayed on navigation bar.
 
 ## List of Steps
-in cookie
 <ol>
     <li>Check internet is connected</li>
     <li>Launch the application 
