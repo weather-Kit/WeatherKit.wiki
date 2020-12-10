@@ -62,7 +62,7 @@ User wants to check the weather forecast of current and other cities. On visitin
 2|The system displays weather details for the current location.|Weather details are displayed on home page.
 3|The system presents a way to enter location information.|Location input fields displayed on home page.
 4|The system displays weather details for a new location.|Weather details are displayed on home page when new location selected or zip code is entered.
-5|System presents a way for the user to set preferences for time format and temp units.|Settings link displayed on navigation bar.
+5|System presents a way for the user to set preferences for time format and units.|Settings link displayed on navigation bar.
 
 ## List of Steps
 <ol>
@@ -79,9 +79,9 @@ User wants to check the weather forecast of current and other cities. On visitin
                     <li>Establish secure connection to the remote server</li>
                     <li>Retrieve location
                         <ol>
-                            <li>Retrieve if any preferred location is set by the user</li>
-                            <li>If not, if location access is permitted retrieve the current location</li>
-                            <li>If location access is not permitted, user provides permission to the app to access location and/or sets the location</li>
+                            <li>Retrieve location from cookie</li>
+                            <li>If no location is stored in cookie, get location from user's current location</li>
+                            <li>If current location access is not permitted, user provides permission to the app to access location and/or sets the location</li>
                         </ol>
                     </li>
                     <li>API call is made to access weather details for the location</li>
@@ -92,27 +92,16 @@ User wants to check the weather forecast of current and other cities. On visitin
     </li>
     <li>Select Location
        <ol>
-           <li>Enter zip code or city name as location</li>
+           <li>Enter zip code or select city</li>
            <li>Matching options listed as a drop-down</li>
-           <li>Select location from the available drop-down options</li>
+           <li>Select city from the available drop-down options</li>
            <li>API call is made to access weather details for the location</li>
            <li>Weather details are displayed</li>
        </ol>
     </li>
-    <li>Add Location
-       <ol>
-           <li>Enter zip code or city name as location</li>
-           <li>Matching options listed as a drop-down</li>
-           <li>Select location from the available drop-down options</li>
-           <li>Save the location for easy access to view weather details</li>
-       </ol>
-    </li>
     <li>Settings
        <ol>
-           <li>Preferred location</li>
-           <li>View Temperature in C, F, or both</li>
            <li>Units in Imperial (F, mph, in), Metric (C, km/h, mm), or Hybrid (C, mph, mm)</li>
-           <li>Wind Direction Cardinal (N, S, E, W), or Degrees (0 – 360)</li>
            <li>Time Format (12/24 hr)</li>
        </ol>
     </li>
