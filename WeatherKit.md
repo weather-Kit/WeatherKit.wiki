@@ -27,7 +27,7 @@ WeatherKit provides an easy way to access weather details from anywhere using an
 
 WeatherKit uses the OpenWeatherMap api, one of the best weather API’s to enhance user experience and functionality. WeatherKit found that many customers are used to a specific temperature unit and preferred to know the temperature in the specific unit, despite other units that may be used locally. To facilitate this, WeatherKit provides a unique optional feature that allows users to set their preferred unit or time format.  
 
-In the next version, WeatherKit will store data centrally making it easy for users to login from any device synchronizing the preferences.
+In the next version, WeatherKit will store data centrally making it easy for users to login from any device synchronizing the preferred settings.
 
 ## Project Details 
 
