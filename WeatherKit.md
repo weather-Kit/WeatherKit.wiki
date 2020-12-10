@@ -46,13 +46,13 @@ User wants to check the weather forecast of current and other cities. On visitin
 ## Use Case Scenario 
 
 <ol>
-  <li>Select Location</li>
-  <li>View Weather Forecast</li>
+  <li>Select location</li>
+  <li>View weather forecast</li>
   <li>Set preferred settings</li>
-  <li>View Weather Forecast</li>
+  <li>View weather forecast</li>
 </ol>
 <br>
-[[img/UseCase-diagram.jpg|alt=use case scenario image]]
+[[img/Use_Case_Diagram.PNG|alt=use case scenario image]]
 
 ## System Technical Specification
 
