@@ -46,7 +46,7 @@ User wants to check the weather forecast of current and other cities. On visitin
 ## Use Case Scenario 
 
 <ol>
-  <li>Select location</li>
+  <li>Select/Enter location</li>
   <li>View weather forecast</li>
   <li>Set preferred settings</li>
   <li>View weather forecast</li>
