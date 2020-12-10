@@ -176,17 +176,17 @@ User wants to check the weather forecast of current and other cities. On visitin
          <td>3</td>
          <td>Select Location</td>
          <td>3</td>
-         <td>Ensure weather details of a selected valid location is displayed</td>
+         <td>Ensure weather details for selected valid location are displayed</td>
       </tr>
       <tr>
          <td>3.1</td>
-         <td>Enter zip code or city name as location</td>
+         <td>Enter zip code or select city name from drop-down list for location</td>
          <td>3.1</td>
          <td>Search all matching locations on user entry via the API call</td>
       </tr>
       <tr>
          <td>3.2</td>
-         <td>Matching options listed as a drop-down</td>
+         <td>Filter options listed in drop-down based on user input for city search</td>
          <td>3.2</td>
          <td>Ensure the search locations are shown in the drop-down element</td>
       </tr>
@@ -207,46 +207,22 @@ User wants to check the weather forecast of current and other cities. On visitin
          <td>Weather details are displayed</td>
          <td>3.5</td>
          <td>Ensure details are placed in respective elements</td>
-      </tr>
-         <td>4</td>
-         <td>Add Location</td>
-         <td>4</td>
-         <td>Ensure a location can be added for weather retrieval with ease</td>
-      </tr>
       <tr>
-         <td>5</td>
+         <td>4</td>
          <td>Settings </td>
-         <td>5</td>
+         <td>4</td>
          <td>Set default values for ease of operations and store locally</td>
       </tr>
       <tr>
          <td>5.1</td>
-         <td>Preferred location</td>
-         <td>5.1</td>
-         <td>Ensure using Select Location, a preferred location can be set</td>
-      </tr>
-      <tr>
-         <td>5.2</td>
-         <td>View Temperature in C, F, or both</td>
-         <td>5.2</td>
-         <td>Ensure the temperature is displayed in appropriate unit(s)</td>
-      </tr>
-      <tr>
-         <td>5.3</td>
          <td>Units in Imperial (F, mph, in), Metric (C, km/h, mm), or Hybrid (C, mph, mm)</td>
-         <td>5.3</td>
+         <td>5.1</td>
          <td>Ensure the weather details are displayed in selected units</td>
       </tr>
       <tr>
-         <td>5.4</td>
-         <td>Wind Direction Cardinal (N, S, E, W), or Degrees (0 – 360)</td>
-         <td>5.4</td>
-         <td>Ensure wind direction details are displayed in proper pattern</td>
-      </tr>
-      <tr>
-         <td>5.5</td>
+         <td>5.2</td>
          <td>Time Format (12/24 hr)</td>
-         <td>5.5</td>
+         <td>5.2</td>
          <td>Ensure time is shown in the set format</td>
       </tr>
    </tbody>
