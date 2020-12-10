@@ -214,15 +214,15 @@ User wants to check the weather forecast of current and other cities. On visitin
          <td>Set default values for ease of operations and store locally</td>
       </tr>
       <tr>
-         <td>5.1</td>
+         <td>4.1</td>
          <td>Units in Imperial (F, mph, in), Metric (C, km/h, mm), or Hybrid (C, mph, mm)</td>
-         <td>5.1</td>
+         <td>4.1</td>
          <td>Ensure the weather details are displayed in selected units</td>
       </tr>
       <tr>
-         <td>5.2</td>
+         <td>4.2</td>
          <td>Time Format (12/24 hr)</td>
-         <td>5.2</td>
+         <td>4.2</td>
          <td>Ensure time is shown in the set format</td>
       </tr>
    </tbody>
