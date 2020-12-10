@@ -279,8 +279,6 @@ User wants to check the weather forecast of current and other cities. On visitin
 
 [[img/weatherKitLibrary-ClassDiagram.jpg|alt=library class diagram image]]
 
-[[img/weatherKitLibraryModels-ClassDiagram.jpg|alt=library models class diagram image]]
-
 ## Sequence Diagram
 
 [[img/weatherApp-sequence-diagram.jpeg|alt=sequence diagram image]]
