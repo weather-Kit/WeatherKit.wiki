@@ -1,6 +1,6 @@
 # Welcome to the WeatherKit wiki!
 
-WeatherKit is easy to use, lightweight, flexible application to view weather forecasts. Its continuous integration helps know the weather of any location in different units and time formats.
+WeatherKit is an easy to use, lightweight, and flexible application to view weather forecasts. Its continuous integration helps know the weather of any location in different units and time formats.
 
 ## Table of Contents
 - [Scope](#scope)
