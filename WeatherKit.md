@@ -93,8 +93,8 @@ User wants to check the weather forecast of current and other cities. On visitin
     <li>Select Location
        <ol>
            <li>Enter zip code or select city</li>
-           <li>Matching options listed as a drop-down</li>
            <li>Select city from the available drop-down options</li>
+           <li>Filter options listed in drop-down based on user input for city search</li>
            <li>API call is made to access weather details for the location</li>
            <li>Weather details are displayed</li>
        </ol>
