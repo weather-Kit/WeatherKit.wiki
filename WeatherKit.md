@@ -321,7 +321,7 @@ User wants to check the weather forecast of current and other cities. On visitin
   <td align="center">Collaborators</td>
 </tr>
 <tr>
-  <td>Holds current settings for weather display<br>(Unit type, temperature, time format, preferred location)</td>
+  <td>Holds current settings for weather display<br>(Unit type, time format)</td>
   <td>ILocalDbOperations<br>ILocationService</td>
 </tr>
 </table>
