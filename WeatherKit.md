@@ -41,7 +41,7 @@ Assumptions:
 2. User device has access to a web browser 
 3. User device’s browser has access to internet  
 
-User wants to check the weather forecast of current and other cities. On visiting the WeatherKit website, weather details of the current location are displayed. User has the option to search and select any city name from a drop-down list or enter a 5 digit zip code. Weather details of that selected location will be displayed. User can set Settings for different units and time. 
+User wants to check the weather forecast of current and other cities. On visiting the WeatherKit website, weather details of the current location are displayed. User has the option to search and select any city from a drop-down list or enter a 5 digit zip code. Weather details of that selected location will be displayed. User can set Settings for different units and time. 
 
 ## Use Case Scenario 
 
